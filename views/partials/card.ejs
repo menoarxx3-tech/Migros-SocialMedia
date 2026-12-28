@@ -1,0 +1,1 @@
+<section class="panel <%= locals.cls || '' %>" <%- locals.anchor ? `id="${anchor}"` : '' %>><div class="panel-head"><h2><%= heading %></h2><div class="end"><%- locals.end || '' %></div><% if (locals.sub) { %><div class="sub"><%= sub %></div><% } %></div><div class="panel-body" id="<%= id %>"><%- locals.html || '<span class="skel"></span>' %></div></section>

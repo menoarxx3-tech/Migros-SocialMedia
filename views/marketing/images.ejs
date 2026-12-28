@@ -1,0 +1,27 @@
+<%- include('/partials/page-header', { heading: t('AI Marketing Studio'), text: t('Build product creatives from real photographs, with or without an AI background.') }) %><%- include('_tabs') %>
+<div class="grid g-1-2 mb">
+  <div class="stack">
+    <section class="panel"><div class="panel-head"><h2><%= t('Creative composer') %></h2><div class="sub"><%= t('The product photo is placed unchanged, so packaging and labels stay exact. No AI is needed.') %></div></div><div class="panel-body">
+      <form id="comp" class="fields">
+        <div class="wide"><label class="form-label" for="fmtSel"><%= t('Format') %></label><select class="form-select" id="fmtSel" name="format"><option value="1080x1080"><%= t('Square') %> 1:1</option><option value="1080x1350"><%= t('Portrait') %> 4:5</option><option value="1080x1920"><%= t('Story / Reel') %> 9:16</option><option value="1920x1080"><%= t('Landscape') %> 16:9</option></select></div>
+        <div class="wide"><label class="form-label" for="headline"><%= t('Headline') %></label><input class="form-control" id="headline" name="headline" maxlength="80" value="<%= t('Your headline') %>"></div>
+        <div class="wide"><label class="form-label" for="subline"><%= t('Text') %></label><input class="form-control" id="subline" name="subline" maxlength="120"></div>
+        <div><label class="form-label" for="price"><%= t('Price badge') %></label><input class="form-control" id="price" name="price" maxlength="14"></div>
+        <div><label class="form-label" for="size"><%= t('Product size') %></label><input class="form-range" id="size" name="size" type="range" min="20" max="110" value="60"></div>
+        <div><label class="form-label" for="c1"><%= t('Colour 1') %></label><input class="form-control form-control-color w-100" id="c1" name="c1" type="color" value="#2459d6"></div>
+        <div><label class="form-label" for="c2"><%= t('Colour 2') %></label><input class="form-control form-control-color w-100" id="c2" name="c2" type="color" value="#6a45d0"></div>
+      </form>
+      <label class="drop mt-3" id="photo"><i data-icon="image-up"></i><b><%= t('Add a product photo') %></b><%= t('PNG, JPEG or WebP. A transparent PNG looks best.') %><input type="file" accept="image/png,image/jpeg,image/webp"></label>
+    </div></section>
+    <section class="panel"><div class="panel-head"><h2><%= t('AI image generation') %></h2></div><div class="panel-body">
+      <% if (!imageReady) { %><div class="empty p-2"><i data-icon="unplug"></i><b><%= t('No image provider is connected') %></b><p><%= t('Image generation needs OpenAI, Gemini, Hugging Face or a compatible service with an image model.') %></p><% if (can('ai.manage')) { %><a class="btn btn-sm btn-soft" href="/ai"><%= t('Connect a provider') %></a><% } %></div><% } else { %>
+      <form id="ai" class="fields"><div><label class="form-label" for="purpose"><%= t('Purpose') %></label><select class="form-select" id="purpose" name="purpose"><% for (const [k, v] of Object.entries({ background: 'Background only', advertisement: 'Product advertisement', creative: 'Promotional creative', social: 'Social media artwork', campaign: 'Campaign visual' })) { %><option value="<%= k %>"><%= t(v) %></option><% } %></select></div>
+        <div><label class="form-label" for="asize"><%= t('Format') %></label><select class="form-select" id="asize" name="size"><option>1024x1024</option><option>1024x1536</option><option>1536x1024</option></select></div>
+        <div class="wide"><label class="form-label" for="prompt"><%= t('Describe the image') %></label><textarea class="form-control" id="prompt" name="prompt" rows="3" required></textarea><div class="invalid-feedback"></div></div>
+        <div class="wide"><label class="form-label" for="referenceId"><%= t('Product photo as reference') %></label><select class="form-select" id="referenceId" name="referenceId"></select><div class="form-text"><%= t('AI may still alter labels. For exact packaging, generate a background and place the photo in the composer.') %></div></div>
+        <div class="wide"><button class="btn btn-ai w-100"><i data-icon="sparkles"></i> <%= t('Generate image') %></button></div></form><% } %>
+    </div></section>
+  </div>
+  <section class="panel"><div class="panel-head"><h2><%= t('Preview') %></h2><div class="end"><button class="btn btn-sm btn-soft" id="dl"><i data-icon="download"></i> <%= t('Download') %></button><% if (can('marketing.write')) { %><button class="btn btn-sm btn-primary" id="saveComp"><i data-icon="save"></i> <%= t('Save') %></button><% } %></div><div class="sub"><%= t('Drag the product to move it.') %></div></div><div class="panel-body"><div class="stage"><canvas id="canvas" width="1080" height="1080"></canvas></div></div></section>
+</div>
+<%- include('/partials/card', { id: 'assets', heading: t('Image library') }) %>

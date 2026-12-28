@@ -1,0 +1,1 @@
+<div class="tabs"><% for (const [k, v] of Object.entries(tabs)) { const ic = { content: 'pen-line', images: 'image', video: 'clapperboard', calendar: 'calendar-days', library: 'library' }[k]; %><a href="/marketing<%= k === 'content' ? '' : `/${k}` %>" class="<%= k === tab ? 'active' : '' %>"><i data-icon="<%= ic %>"></i><%= t(v) %></a><% } %></div>

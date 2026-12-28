@@ -1,0 +1,13 @@
+<%- include('/partials/page-header', { heading: t('AI Assistant'), text: t('Ask about sales, campaigns, stock and marketing. Company figures come from your local database.'), actions: `<a class="btn btn-soft" href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer"><i data-icon="external-link"></i> ${t('Open ChatGPT')}</a>` }) %>
+<%- include('/partials/tabs', { items: { chat: 'Company assistant', chatgpt: 'ChatGPT' } }) %>
+<div data-panel="chat">
+  <% if (!can('ai.use')) { %><div class="note warn"><i data-icon="lock"></i><div><%= t('Your role does not allow this action.') %></div></div><% } else { %>
+  <% if (!connected) { %><div class="note mb"><i data-icon="info"></i><div><%= t('No AI provider is connected. Standard business questions are answered with calculations from your data.') %> <% if (can('ai.manage')) { %><a href="/ai"><%= t('Connect a provider') %></a><% } %></div></div><% } %>
+  <div class="assistant-page">
+    <aside class="panel threads"><button class="btn btn-soft w-100 mb-2" id="newChat"><i data-icon="plus"></i> <%= t('New conversation') %></button><div id="threads"></div></aside>
+    <%- include('/partials/chat', { id: 'chat', placeholder: t('Ask a business question…') }) %>
+  </div>
+  <div class="d-flex align-items-center gap-2 mt-2"><label class="form-label m-0" for="mode"><%= t('Focus') %></label><select class="form-select w-auto" id="mode"><% for (const [k, v] of Object.entries({ general: 'General questions', analysis: 'Business analysis', marketing: 'Marketing strategy', content: 'Content creation', report: 'Report summaries' })) { %><option value="<%= k %>"><%= t(v) %></option><% } %></select><span class="muted small"><%= t('AI can make mistakes. Check important decisions against the reports.') %></span></div>
+  <% } %>
+</div>
+<div data-panel="chatgpt" hidden><section class="panel" id="gpt"></section></div>

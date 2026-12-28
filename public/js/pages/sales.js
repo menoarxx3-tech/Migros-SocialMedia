@@ -1,0 +1,15 @@
+import { $, $$, api, fmt, on, put, qs, t } from '../core/core.js';
+import { coverageNote, delta, kpi, rangeFilter, table, toast } from '../core/ui.js';
+import { chart } from '../core/charts.js';
+
+const cfg = JSON.parse($('#cfg').textContent); let d; let query; let dim = 'categories'; let filter; let seq = 0; const ONE = { categories: 'category', branches: 'branch', brands: 'brand', products: 'product' };
+const rank = () => { table('#rank', { rows: d[dim], limit: 30, cols: [{ key: 'rank', label: '#' }, { key: 'name', label: t('Name') }, { key: 'units', label: t('Units'), fmt: 'num' }, { key: 'prevRevenue', label: t('Previous'), fmt: 'money' }, { key: 'revenue', label: t('Revenue'), fmt: 'money' }, { key: 'share', label: t('Share'), fmt: 'share' }, { key: 'growth', label: t('Change'), r: true, render: (r) => delta(r.growth) }] }); $$('[data-exp]').forEach((a) => { a.href = `/api/sales/export?${qs({ ...query, dim: ONE[dim], format: a.dataset.exp })}`; }); };
+async function load(q) {
+  query = q; const n = (seq += 1); let r; try { r = await api.get(`/api/sales?${qs(q)}`); } catch (e) { toast(e.message, 'error'); return; } if (n !== seq) return; d = r;
+  const c = d.compare; const vs = t('vs. previous period'); put('#cov', coverageNote(d.coverage, d.range, filter));
+  put('#kpis', [kpi({ hero: true, label: t('Revenue'), icon: 'banknote', value: fmt.money(c.now.revenue), change: c.growth, sub: vs }), kpi({ label: t('Previous period'), icon: 'history', value: c.comparable ? fmt.money(c.before.revenue) : '–', sub: `${fmt.day(d.range.prevFrom)} – ${fmt.day(d.range.prevTo)}` }), kpi({ label: t('Units sold'), icon: 'package', value: fmt.num(c.now.units), change: c.unitGrowth, sub: vs }), kpi({ label: t('Average price per unit'), icon: 'tag', value: fmt.money2(c.now.units ? c.now.revenue / c.now.units : null), sub: t('revenue ÷ units') }), kpi({ label: t('Best category'), icon: 'award', value: d.categories[0]?.name || '–', sub: fmt.money(d.categories[0]?.revenue) }), kpi({ label: t('Best branch'), icon: 'store', value: d.branches[0]?.name || '–', sub: fmt.money(d.branches[0]?.revenue) })]);
+  chart('cSeries', { type: 'line', fmt: 'money', labels: d.series.map((x) => fmt.day(x.date)), series: [{ name: t('This period'), data: d.series.map((x) => x.revenue), fill: true }, { name: t('Previous period'), data: d.previous.slice(-d.series.length).map((x) => x.revenue), color: 'muted', dash: true }] });
+  chart('cMonth', { type: 'bar', fmt: 'money', labels: d.monthly.map((x) => fmt.month(x.month)), series: [{ name: t('Revenue'), data: d.monthly.map((x) => x.revenue) }] });
+  chart('cBranch', { type: 'bar', horizontal: true, fmt: 'money', labels: d.branches.slice(0, 10).map((x) => x.name), series: [{ name: t('This period'), data: d.branches.slice(0, 10).map((x) => x.revenue) }, { name: t('Previous period'), data: d.branches.slice(0, 10).map((x) => x.prevRevenue), color: 'muted' }] }); rank();
+}
+on('#dim', 'click', 'button', (b) => { dim = b.dataset.d; $$('#dim button').forEach((x) => x.classList.toggle('active', x === b)); if (d) rank(); }); filter = rangeFilter('#pageActions', load, { options: cfg.options });

@@ -1,0 +1,6 @@
+<%- include('/partials/page-header', { heading: t('Reports & Documents'), text: t('Create reports for management and download them.') }) %>
+<div class="grid g-1-2 mb"><form class="panel" id="make" novalidate><div class="panel-head"><h2><%= t('New report') %></h2></div><div class="panel-body"><label class="form-label" for="type"><%= t('Report type') %></label><select class="form-select mb-3" id="type" name="type"><% for (const [k, v] of Object.entries(types)) { %><option value="<%= k %>"><%= t(v) %></option><% } %></select><span class="form-label d-block"><%= t('Period') %></span><div class="mb-3" id="range"></div>
+  <% if (can('data.export')) { %><span class="form-label d-block"><%= t('Download as') %></span><div class="d-flex flex-wrap gap-2"><% for (const f of formats) { %><button type="button" class="btn <%= f === 'pdf' ? 'btn-primary' : 'btn-soft' %>" data-format="<%= f %>"><%= f.toUpperCase() %></button><% } %></div><% } %></div></form>
+  <section class="panel"><div class="panel-head pb-2"><h2><%= t('Preview') %></h2><div class="end" id="demo"></div></div><div class="panel-body preview-doc" id="preview"></div></section></div>
+<section class="panel"><div class="panel-head pb-2"><h2><%= t('Report history') %></h2></div><div id="hist"></div></section>
+<script type="application/json" id="cfg"><%- json({ types, edit: can('data.export') }) %></script>

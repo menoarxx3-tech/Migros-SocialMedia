@@ -1,0 +1,21 @@
+'use strict';
+const { Router } = require('express');
+const c = require('../controllers/support');
+const { need } = require('../middleware/auth');
+const upload = require('../middleware/upload');
+
+const r = Router();
+const w = need('support.write');
+r.get('/support', c.page);
+r.get('/api/support/conversations', c.list);
+r.get('/api/support/conversations/:id', c.detail);
+r.patch('/api/support/conversations/:id', w, c.update);
+r.post('/api/support/conversations/:id/reply', w, c.reply);
+r.post('/api/support/messages/:id/review', w, c.review);
+r.post('/api/support/ask', w, c.ask);
+r.get('/api/support/knowledge', c.knowledge);
+r.post('/api/support/knowledge', w, upload.file, c.uploadDoc);
+r.patch('/api/support/knowledge/:id', w, c.approveDoc);
+r.delete('/api/support/knowledge/:id', w, c.removeDoc);
+r.put('/api/support/settings', w, c.settings);
+module.exports = r;

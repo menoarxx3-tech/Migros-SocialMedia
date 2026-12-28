@@ -1,0 +1,3 @@
+<div class="widget"><div class="widget-head"><%= company || 'MIGROS AI HUB' %><small><%= t('Automated assistant. A colleague can join at any time.') %></small></div>
+<div class="chat-log" id="log" aria-live="polite"><div class="msg assistant"><%= greeting || t('Hello! How can we help you?') %></div></div>
+<form class="composer" id="f"><textarea class="form-control" rows="1" maxlength="2000" required placeholder="<%= t('Write a message…') %>" aria-label="<%= t('Write a message…') %>"></textarea><button class="btn btn-primary" aria-label="<%= t('Send') %>"><i data-icon="send"></i></button></form></div>

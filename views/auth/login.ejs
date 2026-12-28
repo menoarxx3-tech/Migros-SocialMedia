@@ -1,0 +1,7 @@
+<div class="auth"><%- include('/auth/hero') %>
+  <section class="auth-panel"><form class="auth-form" method="post" action="/login"><h2><%= t('Sign in') %></h2><p class="muted"><%= t('Use your MIGROS AI HUB account.') %></p>
+    <% if (error) { %><div class="note bad mb"><%= error %></div><% } %>
+    <input type="hidden" name="_csrf" value="<%= csrf %>"><input type="hidden" name="next" value="<%= next %>">
+    <label class="form-label" for="u"><%= t('Username') %></label><input class="form-control mb-3" id="u" name="username" autocomplete="username" required autofocus>
+    <label class="form-label" for="p"><%= t('Password') %></label><input class="form-control mb-4" id="p" name="password" type="password" autocomplete="current-password" required>
+    <button class="btn btn-primary w-100"><%= t('Sign in') %></button></form></section></div>

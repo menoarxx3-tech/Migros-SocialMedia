@@ -1,0 +1,9 @@
+<% const dl = (s) => s ? s.split('-').reverse().join('.') : '–'; %>
+<a class="small" href="/campaigns">← <%= t('All campaigns') %></a>
+<%- include('/partials/page-header', { heading: c.name, text: [c.brand, c.product, `${dl(c.start_date)} – ${dl(c.end_date)}`].filter(Boolean).join(' · '), actions: can('campaigns.write') ? `<button class="btn btn-soft" id="addResult"><i data-icon="plus"></i> ${t('Add results')}</button><button class="btn btn-soft" id="edit"><i data-icon="pencil"></i> ${t('Edit')}</button><button class="icon-btn text-bad" id="del" aria-label="${t('Delete')}" title="${t('Delete')}"><i data-icon="trash-2"></i></button>` : '' }) %>
+<% if (c.is_demo) { %><div class="note warn mb"><i data-icon="flask-conical"></i><div><%= t('This is a sample campaign with generated results.') %></div></div><% } %>
+<div class="grid kpis mb" id="kpis"></div>
+<div class="grid g2 mb"><%- include('/partials/chart-card', { id: 'cDaily', heading: t('Cost and attributed revenue') }) %><%- include('/partials/card', { id: 'expected', heading: t('Expected and actual KPIs') }) %></div>
+<%- include('/partials/card', { id: 'ab', heading: t('A/B testing'), cls: 'mb', sub: t('Two-proportion z-test with Bonferroni correction, 95% confidence. No verdict is given for small samples.') }) %>
+<div class="grid g2"><%- include('/partials/card', { id: 'brief', heading: t('Brief') }) %><%- include('/partials/card', { id: 'strategy', heading: t('Strategy') }) %></div>
+<script type="application/json" id="cfg"><%- json({ c, products: products.map((p) => p.name), brands, statuses, connected }) %></script>

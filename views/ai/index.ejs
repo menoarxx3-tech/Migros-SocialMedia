@@ -1,0 +1,5 @@
+<%- include('/partials/page-header', { heading: t('AI Models & API'), text: t('Connect providers. Keys are encrypted on this computer and never reach the browser again.') }) %>
+<%- include('/partials/tabs', { items: { providers: 'Providers', routing: 'Models per task', usage: 'Usage and costs' } }) %>
+<div data-panel="providers"><div class="note mb"><i data-icon="info"></i><div><%= t('For free, private AI on this PC install Ollama, run "ollama pull llama3.2" and turn it on here. With other providers, the text you send leaves this computer.') %></div></div><div class="grid g3" id="providers"></div></div>
+<div data-panel="routing" hidden><form class="panel" id="routing" style="max-width:900px"><div class="panel-body" id="routeBody"></div></form></div>
+<div data-panel="usage" hidden><div class="grid g-2-1 mb"><%- include('/partials/card', { id: 'byProvider', heading: t('Last 30 days') }) %><%- include('/partials/chart-card', { id: 'cTokens', heading: t('Tokens per day') }) %></div><%- include('/partials/card', { id: 'errors', heading: t('Recent errors') }) %></div>

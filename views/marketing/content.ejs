@@ -1,0 +1,3 @@
+<%- include('/partials/page-header', { heading: t('AI Marketing Studio'), text: t('Create, edit and plan marketing content for your brands.') }) %><%- include('_tabs') %>
+<% if (!connected) { %><div class="note mb"><i data-icon="info"></i><div><%= t('No AI provider is connected. Drafts come from built-in Albanian and English templates and are labelled as such.') %> <% if (can('ai.manage')) { %><a href="/ai"><%= t('Connect a provider') %></a><% } %></div></div><% } %>
+<div class="grid g-1-2"><%- include('_generator') %></div>

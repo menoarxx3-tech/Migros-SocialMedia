@@ -1,0 +1,28 @@
+import { $, $$, api, fmt, html, icon, dateText, isoDay, on, put, store, t } from '../core/core.js';
+import { ask, busy, demoTag, fail, formModal, toast } from '../core/ui.js';
+
+const cfg = JSON.parse($('#cfg').textContent); let view = store.get('calView', 'month'); let cur = new Date(); let items = [];
+const add = (d, n) => { const x = new Date(d); x.setDate(x.getDate() + n); return x; }; const monday = (d) => add(d, -((d.getDay() + 6) % 7));
+const span = () => { if (view === 'day') return [cur, 1]; if (view === 'week') return [monday(cur), 7]; const f = monday(new Date(cur.getFullYear(), cur.getMonth(), 1)); const last = new Date(cur.getFullYear(), cur.getMonth() + 1, 0); return [f, Math.ceil(((last - f) / 864e5 + 1) / 7) * 7]; };
+const ev = (i) => html`<button type="button" class="ev ${i.status}" draggable="${cfg.edit}" data-ev="${i.id}" title="${i.title}"><b>${i.title}</b><small>${i.scheduled_at.slice(11, 16)} · ${i.platform || '–'} · ${t(`status.${i.status}`)}</small></button>`;
+async function load() {
+  const [s, n] = span(); const days = Array.from({ length: n }, (_, i) => add(s, i)); try { ({ items } = await api.get(`/api/marketing/calendar?from=${isoDay(days[0])}&to=${isoDay(days.at(-1))}`)); } catch (e) { fail(e); return; }
+  $$('#view button').forEach((b) => b.classList.toggle('active', b.dataset.v === view));
+  $('#calTitle').textContent = view === 'month' ? dateText(cur, { month: 'long', year: 'numeric' }) : view === 'day' ? dateText(cur, { weekday: 'long', day: 'numeric', month: 'long' }) : `${fmt.day(isoDay(days[0]))} – ${fmt.date(isoDay(days[6]))}`;
+  put('#cal', html`<div class="cal ${view === 'week' ? 'week' : view === 'day' ? 'one' : ''}">${view !== 'day' && days.slice(0, 7).map((d) => html`<div class="dow">${dateText(d, { weekday: 'short' })}</div>`)}${days.map((d) => { const k = isoDay(d); return html`<div class="day ${view === 'month' && d.getMonth() !== cur.getMonth() && 'out'} ${k === isoDay() && 'today'}" data-day="${k}"><div class="n"><span>${d.getDate()}</span>${cfg.edit && html`<button class="icon-btn sm" data-new="${k}" aria-label="${t('Add item')} ${k}">${icon('plus')}</button>`}</div>${items.filter((i) => i.scheduled_at.startsWith(k)).map(ev)}</div>`; })}</div>`);
+}
+const list = () => [{ name: 'title', label: t('Title'), required: true, wide: true }, { name: 'body', label: t('Text'), type: 'textarea', rows: 5, wide: true }, { name: 'scheduled_at', label: t('Date and time'), type: 'datetime-local', required: true }, { name: 'status', label: t('Status'), type: 'select', options: cfg.statuses.map((s) => ({ value: s, label: t(`status.${s}`) })) }, { name: 'platform', label: t('Platform'), type: 'select', empty: '–', options: ['facebook', 'instagram', 'tiktok', 'youtube', 'linkedin', 'email', 'web'] }, { name: 'category', label: t('Category') }, { name: 'campaign_id', label: t('Campaign'), type: 'select', empty: '–', options: cfg.campaigns.map((c) => ({ value: c.id, label: c.name })) }, { name: 'account_id', label: t('Publish through'), type: 'select', empty: t('Manual publishing'), options: cfg.accounts.map((a) => ({ value: a.id, label: `${a.name} (${a.platform})` })) }];
+const open = (i) => {
+  const d = formModal({ title: i.id ? t('Edit item') : t('Add item'), list: list(), size: 'modal-lg', values: { ...i, scheduled_at: i.scheduled_at?.slice(0, 16).replace(' ', 'T') }, intro: i.id && html`<div class="mb-2">${demoTag(i)} ${i.error && html`<div class="note bad">${i.error}</div>`}</div>`, onSubmit: async (v) => { if (i.id) await api.patch(`/api/marketing/calendar/${i.id}`, v); else await api.post('/api/marketing/calendar', v); toast(t('Saved')); load(); } });
+  if (i.id && cfg.edit) { const b = document.createElement('button'); b.type = 'button'; b.className = 'btn btn-soft me-auto text-bad'; b.textContent = t('Delete'); $('.modal-footer', d.el).prepend(b); b.onclick = async () => { if (await ask(t('Delete item'), i.title, { ok: t('Delete'), danger: true })) busy(b, async () => { await api.del(`/api/marketing/calendar/${i.id}`); d.close(); load(); }); }; }
+};
+const go = (n) => { cur = view === 'month' ? new Date(cur.getFullYear(), cur.getMonth() + n, 1) : add(cur, n * (view === 'week' ? 7 : 1)); load(); };
+$('#prev').onclick = () => go(-1); $('#next').onclick = () => go(1); $('#today').onclick = () => { cur = new Date(); load(); };
+on('#view', 'click', 'button', (b) => { view = b.dataset.v; store.set('calView', view); load(); });
+$('#add')?.addEventListener('click', () => open({ scheduled_at: `${isoDay()} 18:00:00`, status: 'draft' }));
+on('#cal', 'click', '[data-new]', (b) => open({ scheduled_at: `${b.dataset.new} 18:00:00`, status: 'draft' })); on('#cal', 'click', '[data-ev]', (b) => open(items.find((i) => i.id === Number(b.dataset.ev))));
+let drag; const cal = $('#cal'); on(cal, 'dragstart', '[data-ev]', (b, e) => { drag = b.dataset.ev; e.dataTransfer.effectAllowed = 'move'; });
+on(cal, 'dragover', '[data-day]', (d, e) => { e.preventDefault(); $$('.over', cal).forEach((x) => x.classList.remove('over')); d.classList.add('over'); });
+on(cal, 'drop', '[data-day]', async (d, e) => { e.preventDefault(); d.classList.remove('over'); const i = items.find((v) => v.id === Number(drag)); if (!i || i.scheduled_at.startsWith(d.dataset.day)) return; try { await api.patch(`/api/marketing/calendar/${i.id}`, { scheduled_at: `${d.dataset.day}${i.scheduled_at.slice(10)}` }); load(); } catch (x) { fail(x); } });
+load();
+const draft = store.get('calDraft', null); if (draft && window.location.hash === '#new') { open({ scheduled_at: `${isoDay()} 18:00:00`, status: 'draft', ...draft }); } store.set('calDraft', null);

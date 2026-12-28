@@ -1,0 +1,20 @@
+'use strict';
+const { Router } = require('express');
+const c = require('../controllers/settings');
+const { need } = require('../middleware/auth');
+
+const r = Router();
+const w = need('settings.manage');
+const u = need('users.manage');
+r.get('/settings', c.page);
+r.put('/api/settings', w, c.save);
+r.get('/api/catalog/:type', c.catalog);
+r.post('/api/catalog/:type', w, c.createCatalog);
+r.put('/api/catalog/:type/:id', w, c.updateCatalog);
+r.delete('/api/catalog/:type/:id', w, c.removeCatalog);
+r.get('/api/users', u, c.users);
+r.post('/api/users', u, c.createUser);
+r.patch('/api/users/:id', u, c.updateUser);
+r.delete('/api/users/:id', u, c.removeUser);
+r.put('/api/roles', u, c.roles);
+module.exports = r;

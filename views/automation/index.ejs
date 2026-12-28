@@ -1,0 +1,3 @@
+<%- include('/partials/page-header', { heading: t('Automation Center'), text: t('Scheduled jobs run while the application is open.'), actions: can('automation.manage') ? `<button class="btn btn-primary" id="add"><i data-icon="plus"></i> ${t('New automation')}</button>` : '' }) %>
+<section class="panel mb"><div class="panel-head pb-2"><h2><%= t('Workflows') %></h2></div><div id="flows"></div></section><section class="panel"><div class="panel-head pb-2"><h2><%= t('Execution history') %></h2></div><div id="runs"></div></section>
+<script type="application/json" id="cfg"><%- json({ tasks, edit: can('automation.manage') }) %></script>

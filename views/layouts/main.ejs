@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="<%= lang %>" data-bs-theme="<%= theme %>">
+<head><%- include('/partials/head') %></head>
+<body data-currency="<%= settings.currency %>" data-demo="<%= isDemo ? 1 : 0 %>">
+  <div class="shell">
+    <%- include('/partials/sidebar') %>
+    <div class="main">
+      <%- include('/partials/header') %>
+      <% if (isDemo) { %>
+        <div class="demo-strip"><i data-icon="flask-conical"></i><span><%= t('Demo mode: all business figures are generated sample data, not company results.') %></span><a href="/data#storage"><%= t('Use company data') %></a></div>
+      <% } %>
+      <main class="content" id="content"><%- body %></main>
+      <%- include('/partials/footer') %>
+    </div>
+  </div>
+  <div class="backdrop" id="backdrop"></div>
+  <%- include('/partials/modals') %>
+  <%- include('/partials/scripts') %>
+</body>
+</html>

@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="<%= lang %>" data-bs-theme="<%= theme %>">
+<head><%- include('/partials/head') %></head>
+<body>
+  <%- body %>
+  <script src="/i18n/<%= lang %>.js"></script>
+  <script src="/vendor/lucide/lucide.js"></script>
+  <script type="module" src="/js/<%= locals.widget ? 'pages/widget' : 'pages/auth' %>.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<header class="topbar">
+  <button class="icon-btn menu-btn" id="menuBtn" aria-label="<%= t('Menu') %>"><i data-icon="menu"></i></button>
+  <button class="search-btn" id="searchBtn" aria-label="<%= t('Search') %>"><i data-icon="search"></i><span><%= t('Search products, campaigns, reports…') %></span><kbd>Ctrl K</kbd></button>
+  <div class="top-right">
+    <time class="clock num" id="clock"></time>
+    <a class="ai-pill" href="<%= can('ai.manage') ? '/ai' : '/assistant' %>" title="<%= t('AI status') %>"><span class="dot <%= aiStatus?.state %>"></span><span><%= aiStatus?.provider ? aiStatus.provider : t('No AI connected') %></span></a>
+    <button class="icon-btn" id="themeBtn" aria-label="<%= t('Switch theme') %>"><i data-icon="<%= theme === 'dark' ? 'sun' : 'moon' %>"></i></button>
+    <%- include('/partials/notifications') %>
+    <div class="dropdown">
+      <button class="icon-btn" data-bs-toggle="dropdown" aria-label="<%= t('User menu') %>"><span class="avatar"><%= user.name.split(/\s+/).map((w) => w[0]).slice(0, 2).join('').toUpperCase() %></span></button>
+      <div class="dropdown-menu dropdown-menu-end">
+        <div class="px-2 py-1"><b><%= user.name %></b><div class="muted small"><%= t({ admin: 'Administrator', ai_manager: 'AI Manager', marketing_manager: 'Marketing Manager', analyst: 'Analyst', viewer: 'Viewer' }[user.role]) %></div></div>
+        <hr class="my-1">
+        <% for (const [k, v] of Object.entries(langs)) { %><button class="dropdown-item" data-lang="<%= k %>"><%= v %><%= k === lang ? ' ✓' : '' %></button><% } %>
+        <hr class="my-1">
+        <button class="dropdown-item" id="profileBtn"><%= t('My profile') %></button>
+        <button class="dropdown-item" id="passwordBtn"><%= t('Change password') %></button>
+        <form method="post" action="/logout"><input type="hidden" name="_csrf" value="<%= csrf %>"><button class="dropdown-item"><%= t('Sign out') %></button></form>
+      </div>
+    </div>
+  </div>
+</header>

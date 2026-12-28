@@ -1,0 +1,6 @@
+<% for (const g of nav) { %>
+  <div class="nav-group"><%= t(g.group) %></div>
+  <% for (const i of g.items) { if (i.id === 'ai' && !can('ai.manage')) continue; %>
+    <a class="nav-item <%= active === i.id ? 'active' : '' %>" href="<%= i.href %>" <%- active === i.id ? 'aria-current="page"' : '' %>><i data-icon="<%= i.icon %>"></i><span><%= t(i.label) %></span></a>
+  <% } %>
+<% } %>

@@ -1,0 +1,31 @@
+import { $, api, html, icon, on, put, t } from '../core/core.js';
+import { action, ask, busy, chip, dropzone, empty, submit, toast, upload } from '../core/ui.js';
+
+const cv = $('#canvas'); const x = cv.getContext('2d'); const form = $('#comp'); let photo = null; let bg = null; let pos = { x: 0.5, y: 0.6 };
+const img = (src) => new Promise((ok, bad) => { const i = new Image(); i.onload = () => ok(i); i.onerror = bad; i.src = src; });
+function wrap(text, max) { const out = []; let l = ''; for (const w of text.split(/\s+/)) { const n = l ? `${l} ${w}` : w; if (x.measureText(n).width > max && l) { out.push(l); l = w; } else l = n; } if (l) out.push(l); return out; }
+function draw() {
+  const v = Object.fromEntries(new FormData(form)); const [W, H] = v.format.split('x').map(Number); if (cv.width !== W || cv.height !== H) { cv.width = W; cv.height = H; } const u = Math.min(W, H) / 1080;
+  if (bg) { const s = Math.max(W / bg.width, H / bg.height); x.drawImage(bg, (W - bg.width * s) / 2, (H - bg.height * s) / 2, bg.width * s, bg.height * s); const g = x.createLinearGradient(0, 0, 0, H * 0.45); g.addColorStop(0, 'rgba(8,14,36,.72)'); g.addColorStop(1, 'rgba(8,14,36,0)'); x.fillStyle = g; x.fillRect(0, 0, W, H); } else { const g = x.createLinearGradient(0, 0, W, H); g.addColorStop(0, v.c1); g.addColorStop(1, v.c2); x.fillStyle = g; x.fillRect(0, 0, W, H); const r = x.createRadialGradient(W * pos.x, H * pos.y, 0, W * pos.x, H * pos.y, Math.max(W, H) * 0.5); r.addColorStop(0, 'rgba(255,255,255,.26)'); r.addColorStop(1, 'rgba(255,255,255,0)'); x.fillStyle = r; x.fillRect(0, 0, W, H); }
+  if (photo) { const s = (Math.min(W, H) * (v.size / 100)) / Math.max(photo.width, photo.height); x.save(); x.shadowColor = 'rgba(0,0,0,.35)'; x.shadowBlur = 50 * u; x.shadowOffsetY = 22 * u; x.drawImage(photo, W * pos.x - (photo.width * s) / 2, H * pos.y - (photo.height * s) / 2, photo.width * s, photo.height * s); x.restore(); } else { x.strokeStyle = 'rgba(255,255,255,.55)'; x.setLineDash([14 * u, 12 * u]); x.lineWidth = 3 * u; const q = 380 * u; x.strokeRect(W * pos.x - q / 2, H * pos.y - q / 2, q, q); x.setLineDash([]); x.fillStyle = 'rgba(255,255,255,.85)'; x.font = `500 ${28 * u}px Inter, sans-serif`; x.textAlign = 'center'; x.fillText(t('Product photo'), W * pos.x, H * pos.y + 10 * u); }
+  x.textAlign = 'left'; x.fillStyle = '#fff'; const m = 70 * u; let y = m + 70 * u; x.font = `750 ${84 * u}px Inter, sans-serif`; for (const l of wrap(v.headline, W - 2 * m)) { x.fillText(l, m, y); y += 92 * u; }
+  x.font = `480 ${38 * u}px Inter, sans-serif`; x.fillStyle = 'rgba(255,255,255,.92)'; for (const l of wrap(v.subline, W - 2 * m)) { x.fillText(l, m, y - 22 * u); y += 50 * u; }
+  if (v.price) { x.font = `750 ${64 * u}px Inter, sans-serif`; const w = x.measureText(v.price).width + 70 * u; const h = 112 * u; const px = W - m - w; const py = H - m - h; x.fillStyle = '#ffd23f'; x.beginPath(); x.roundRect(px, py, w, h, 26 * u); x.fill(); x.fillStyle = '#16203f'; x.fillText(v.price, px + 35 * u, py + 79 * u); }
+}
+form.addEventListener('input', draw); form.addEventListener('submit', (e) => e.preventDefault()); document.fonts.load('750 40px Inter').then(draw); draw();
+let drag = false; const move = (e) => { const r = cv.getBoundingClientRect(); pos = { x: Math.min(1, Math.max(0, (e.clientX - r.left) / r.width)), y: Math.min(1, Math.max(0, (e.clientY - r.top) / r.height)) }; draw(); };
+cv.addEventListener('pointerdown', (e) => { drag = true; cv.setPointerCapture(e.pointerId); move(e); }); cv.addEventListener('pointermove', (e) => drag && move(e)); cv.addEventListener('pointerup', () => { drag = false; });
+const blob = () => new Promise((r) => { cv.toBlob(r, 'image/png'); });
+
+let items = [];
+async function load() {
+  ({ items } = await api.get('/api/marketing/assets'));
+  put('#assets', items.length ? html`<div class="assets">${items.map((a) => html`<div class="asset"><img src="/files/asset/${a.id}" alt="${a.name}" loading="lazy"><div class="cap"><b title="${a.name}">${a.name}</b>${a.kind === 'image' ? chip(html`${icon('sparkles')} AI`, 'ai') : chip(a.kind === 'product' ? t('Photo') : t('Creative'))}<div class="d-flex mt-1">${action('photo', 'package', t('Use as product'), a.id)}${action('bg', 'wallpaper', t('Use as background'), a.id)}<a class="icon-btn sm" href="/files/asset/${a.id}?download=1" title="${t('Download')}" aria-label="${t('Download')}">${icon('download')}</a>${action('del', 'trash-2', t('Delete'), a.id)}</div></div></div>`)}</div>` : empty('image', t('No images yet'), t('Uploaded photos, creatives and generated images are kept here.')));
+  if ($('#referenceId')) put('#referenceId', html`<option value="">${t('None')}</option>${items.filter((i) => i.kind === 'product').map((i) => html`<option value="${i.id}">${i.name}</option>`)}`);
+}
+load();
+dropzone($('#photo'), async (f) => { try { const { asset } = await upload('/api/marketing/assets', f, { kind: 'product' }); photo = await img(`/files/asset/${asset.id}`); draw(); load(); } catch (e) { toast(e.message, 'error'); } });
+on('#assets', 'click', '[data-act]', async (b) => { const { act, id } = b.dataset; if (act === 'del') { if (await ask(t('Delete image'), t('The file will be deleted from this computer.'), { ok: t('Delete'), danger: true })) busy(b, async () => { await api.del(`/api/marketing/assets/${id}`); await load(); }); return; } const i = await img(`/files/asset/${id}`); if (act === 'photo') photo = i; else bg = i; draw(); cv.scrollIntoView({ behavior: 'smooth', block: 'center' }); });
+$('#dl').onclick = async () => { const a = document.createElement('a'); a.href = URL.createObjectURL(await blob()); a.download = 'creative.png'; a.click(); };
+$('#saveComp')?.addEventListener('click', (e) => busy(e.currentTarget, async () => { await upload('/api/marketing/assets', new File([await blob()], `${form.headline.value || 'creative'}.png`, { type: 'image/png' }), { kind: 'composition' }); toast(t('Saved to the library')); await load(); }));
+$('#ai')?.addEventListener('submit', (e) => { e.preventDefault(); submit(e.target, $('button', e.target), async (v) => { const { asset } = await api.post('/api/marketing/images/generate', v); bg = await img(`/files/asset/${asset.id}`); draw(); await load(); toast(t('Image generated')); }); });

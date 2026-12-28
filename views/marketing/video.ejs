@@ -1,0 +1,6 @@
+<%- include('/partials/page-header', { heading: t('AI Marketing Studio'), text: t('Plan videos: scripts, storyboards, captions and voiceovers.') }) %><%- include('_tabs') %>
+<div class="grid g-1-2 mb"><%- include('_generator') %></div>
+<section class="panel"><div class="panel-head"><h2><%= t('Video generation') %></h2><div class="end"><% if (can('ai.manage')) { %><button class="btn btn-sm btn-soft" id="videoCfg"><i data-icon="settings-2"></i> <%= t('Provider') %></button><% } %></div></div><div class="panel-body">
+  <% if (video.ready) { %><form id="videoForm" class="mb"><label class="form-label" for="vp"><%= t('Describe the video') %></label><textarea class="form-control mb-2" id="vp" name="prompt" rows="3" required></textarea><button class="btn btn-ai"><i data-icon="clapperboard"></i> <%= t('Generate video') %></button></form><% } else { %><div class="empty"><i data-icon="unplug"></i><b><%= t('No video provider is connected') %></b><p><%= t('Scripts and storyboards work without one. To generate video files, connect Replicate or your own HTTP service.') %></p></div><% } %>
+  <div class="assets" id="videos"></div></div></section>
+<script type="application/json" id="cfg"><%- json({ video, videoAdapters }) %></script>

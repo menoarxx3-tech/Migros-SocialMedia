@@ -1,0 +1,26 @@
+'use strict';
+const { Router } = require('express');
+const c = require('../controllers/data');
+const { need } = require('../middleware/auth');
+const upload = require('../middleware/upload');
+
+const r = Router();
+const imp = need('data.import');
+const adm = need('data.manage');
+r.get('/data', c.page);
+r.get('/api/data/status', c.status);
+r.post('/api/data/import', imp, upload.file, c.upload);
+r.post('/api/data/import/:id/analyse', imp, c.reanalyse);
+r.post('/api/data/import/:id/commit', imp, c.commit);
+r.get('/api/data/template/:type', c.template);
+r.post('/api/data/workbooks/:name/export', need('data.export'), c.exportBook);
+r.post('/api/data/workbooks/:name/import', imp, c.importBook);
+r.get('/api/data/workbooks/:name', need('data.export'), c.downloadBook);
+r.post('/api/data/backups', adm, c.createBackup);
+r.get('/api/data/backups/:name', adm, c.downloadBackup);
+r.post('/api/data/backups/:name/restore', adm, c.restore);
+r.delete('/api/data/backups/:name', adm, c.removeBackup);
+r.put('/api/data/root', adm, c.moveRoot);
+r.put('/api/data/mode', adm, c.mode);
+r.post('/api/data/demo', adm, c.reseed);
+module.exports = r;

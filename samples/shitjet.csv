@@ -1,0 +1,1441 @@
+﻿Data;Nr. fature;Kodi;Produkti;Marka;Kategoria;Dega;Sasia;Vlera
+30.08.2026;T1001;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;108;37,80
+30.08.2026;T1002;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;43;62,35
+30.08.2026;T1003;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;24;69,60
+30.08.2026;T1004;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;60;57,00
+30.08.2026;T1005;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;45;49,50
+30.08.2026;T1006;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;12;43,20
+30.08.2026;T1007;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;64;22,40
+30.08.2026;T1008;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;24;34,80
+30.08.2026;T1009;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;22;63,80
+30.08.2026;T1010;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;34;32,30
+30.08.2026;T1011;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;30;33,00
+30.08.2026;T1012;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;8;28,80
+31.08.2026;T1013;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;68;23,80
+31.08.2026;T1014;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;29;42,05
+31.08.2026;T1015;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;21;60,90
+31.08.2026;T1016;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;27;25,65
+31.08.2026;T1017;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;30;33,00
+31.08.2026;T1018;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;9;32,40
+31.08.2026;T1019;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;48;16,80
+31.08.2026;T1020;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;16;23,20
+31.08.2026;T1021;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;12;34,80
+31.08.2026;T1022;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;23;21,85
+31.08.2026;T1023;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;21;23,10
+31.08.2026;T1024;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;7;25,20
+01.09.2026;T1025;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;72;25,20
+01.09.2026;T1026;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;25;36,25
+01.09.2026;T1027;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;17;49,30
+01.09.2026;T1028;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;34;32,30
+01.09.2026;T1029;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;32;35,20
+01.09.2026;T1030;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;10;36,00
+01.09.2026;T1031;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;49;17,15
+01.09.2026;T1032;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;21;30,45
+01.09.2026;T1033;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;11;31,90
+01.09.2026;T1034;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;24;22,80
+01.09.2026;T1035;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;24;26,40
+01.09.2026;T1036;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;6;21,60
+02.09.2026;T1037;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;60;21,00
+02.09.2026;T1038;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;28;40,60
+02.09.2026;T1039;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;23;66,70
+02.09.2026;T1040;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;35;33,25
+02.09.2026;T1041;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;32;35,20
+02.09.2026;T1042;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;12;43,20
+02.09.2026;T1043;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;44;15,40
+02.09.2026;T1044;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;20;29,00
+02.09.2026;T1045;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;12;34,80
+02.09.2026;T1046;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;22;20,90
+02.09.2026;T1047;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;20;22,00
+02.09.2026;T1048;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;6;21,60
+03.09.2026;T1049;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;74;25,90
+03.09.2026;T1050;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;29;42,05
+03.09.2026;T1051;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;21;60,90
+03.09.2026;T1052;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;36;34,20
+03.09.2026;T1053;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;37;40,70
+03.09.2026;T1054;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;10;36,00
+03.09.2026;T1055;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;42;14,70
+03.09.2026;T1056;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;23;33,35
+03.09.2026;T1057;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;12;34,80
+03.09.2026;T1058;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;22;20,90
+03.09.2026;T1059;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;22;24,20
+03.09.2026;T1060;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;6;21,60
+04.09.2026;T1061;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;68;23,80
+04.09.2026;T1062;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;39;56,55
+04.09.2026;T1063;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;23;66,70
+04.09.2026;T1064;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;48;45,60
+04.09.2026;T1065;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;36;39,60
+04.09.2026;T1066;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;13;46,80
+04.09.2026;T1067;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;54;18,90
+04.09.2026;T1068;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;25;36,25
+04.09.2026;T1069;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;13;37,70
+04.09.2026;T1070;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;29;27,55
+04.09.2026;T1071;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;22;24,20
+04.09.2026;T1072;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;9;32,40
+05.09.2026;T1073;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;83;29,05
+05.09.2026;T1074;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;48;69,60
+05.09.2026;T1075;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;27;78,30
+05.09.2026;T1076;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;56;53,20
+05.09.2026;T1077;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;46;50,60
+05.09.2026;T1078;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;13;46,80
+05.09.2026;T1079;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;67;23,45
+05.09.2026;T1080;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;31;44,95
+05.09.2026;T1081;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;16;46,40
+05.09.2026;T1082;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;35;33,25
+05.09.2026;T1083;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;31;34,10
+05.09.2026;T1084;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;10;36,00
+06.09.2026;T1085;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;84;29,40
+06.09.2026;T1086;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;32;46,40
+06.09.2026;T1087;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;29;84,10
+06.09.2026;T1088;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;60;57,00
+06.09.2026;T1089;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;45;49,50
+06.09.2026;T1090;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;14;50,40
+06.09.2026;T1091;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;53;18,55
+06.09.2026;T1092;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;30;43,50
+06.09.2026;T1093;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;19;55,10
+06.09.2026;T1094;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;32;30,40
+06.09.2026;T1095;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;31;34,10
+06.09.2026;T1096;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;11;39,60
+07.09.2026;T1097;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;52;18,20
+07.09.2026;T1098;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;25;36,25
+07.09.2026;T1099;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;19;55,10
+07.09.2026;T1100;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;33;31,35
+07.09.2026;T1101;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;32;35,20
+07.09.2026;T1102;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;7;25,20
+07.09.2026;T1103;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;41;14,35
+07.09.2026;T1104;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;19;27,55
+07.09.2026;T1105;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;10;29,00
+07.09.2026;T1106;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;24;22,80
+07.09.2026;T1107;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;22;24,20
+07.09.2026;T1108;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;7;25,20
+08.09.2026;T1109;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;53;18,55
+08.09.2026;T1110;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;27;39,15
+08.09.2026;T1111;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;18;52,20
+08.09.2026;T1112;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;37;35,15
+08.09.2026;T1113;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;26;28,60
+08.09.2026;T1114;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;11;39,60
+08.09.2026;T1115;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;50;17,50
+08.09.2026;T1116;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;16;23,20
+08.09.2026;T1117;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;15;43,50
+08.09.2026;T1118;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;21;19,95
+08.09.2026;T1119;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;17;18,70
+08.09.2026;T1120;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;7;25,20
+09.09.2026;T1121;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;67;23,45
+09.09.2026;T1122;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;33;47,85
+09.09.2026;T1123;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;21;60,90
+09.09.2026;T1124;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;43;40,85
+09.09.2026;T1125;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;35;38,50
+09.09.2026;T1126;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;9;32,40
+09.09.2026;T1127;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;55;19,25
+09.09.2026;T1128;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;17;24,65
+09.09.2026;T1129;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;15;43,50
+09.09.2026;T1130;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;20;19,00
+09.09.2026;T1131;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;24;26,40
+09.09.2026;T1132;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;6;21,60
+10.09.2026;T1133;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;63;22,05
+10.09.2026;T1134;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;35;50,75
+10.09.2026;T1135;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;26;75,40
+10.09.2026;T1136;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;36;34,20
+10.09.2026;T1137;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;39;42,90
+10.09.2026;T1138;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;12;43,20
+10.09.2026;T1139;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;51;17,85
+10.09.2026;T1140;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;23;33,35
+10.09.2026;T1141;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;16;46,40
+10.09.2026;T1142;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;23;21,85
+10.09.2026;T1143;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;23;25,30
+10.09.2026;T1144;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;7;25,20
+11.09.2026;T1145;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;89;31,15
+11.09.2026;T1146;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;41;59,45
+11.09.2026;T1147;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;26;75,40
+11.09.2026;T1148;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;40;38,00
+11.09.2026;T1149;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;39;42,90
+11.09.2026;T1150;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;12;43,20
+11.09.2026;T1151;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;44;15,40
+11.09.2026;T1152;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;19;27,55
+11.09.2026;T1153;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;18;52,20
+11.09.2026;T1154;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;34;32,30
+11.09.2026;T1155;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;22;24,20
+11.09.2026;T1156;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;9;32,40
+12.09.2026;T1157;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;79;27,65
+12.09.2026;T1158;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;39;56,55
+12.09.2026;T1159;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;30;87,00
+12.09.2026;T1160;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;49;46,55
+12.09.2026;T1161;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;52;57,20
+12.09.2026;T1162;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;17;61,20
+12.09.2026;T1163;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;72;25,20
+12.09.2026;T1164;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;30;43,50
+12.09.2026;T1165;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;21;60,90
+12.09.2026;T1166;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;39;37,05
+12.09.2026;T1167;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;26;28,60
+12.09.2026;T1168;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;11;39,60
+13.09.2026;T1169;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;95;33,25
+13.09.2026;T1170;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;44;63,80
+13.09.2026;T1171;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;28;81,20
+13.09.2026;T1172;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;53;50,35
+13.09.2026;T1173;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;42;46,20
+13.09.2026;T1174;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;12;43,20
+13.09.2026;T1175;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;55;19,25
+13.09.2026;T1176;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;27;39,15
+13.09.2026;T1177;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;16;46,40
+13.09.2026;T1178;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;37;35,15
+13.09.2026;T1179;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;24;26,40
+13.09.2026;T1180;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;8;28,80
+14.09.2026;T1181;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;65;22,75
+14.09.2026;T1182;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;21;30,45
+14.09.2026;T1183;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;18;52,20
+14.09.2026;T1184;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;31;29,45
+14.09.2026;T1185;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;28;30,80
+14.09.2026;T1186;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;10;36,00
+14.09.2026;T1187;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;47;16,45
+14.09.2026;T1188;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;14;20,30
+14.09.2026;T1189;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;14;40,60
+14.09.2026;T1190;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;23;21,85
+14.09.2026;T1191;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;21;23,10
+14.09.2026;T1192;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;7;25,20
+15.09.2026;T1193;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;65;22,75
+15.09.2026;T1194;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;30;43,50
+15.09.2026;T1195;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;23;66,70
+15.09.2026;T1196;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;28;26,60
+15.09.2026;T1197;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;25;27,50
+15.09.2026;T1198;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;10;36,00
+15.09.2026;T1199;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;47;16,45
+15.09.2026;T1200;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;17;24,65
+15.09.2026;T1201;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;13;37,70
+15.09.2026;T1202;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;24;22,80
+15.09.2026;T1203;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;17;18,70
+15.09.2026;T1204;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;6;21,60
+16.09.2026;T1205;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;57;19,95
+16.09.2026;T1206;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;24;34,80
+16.09.2026;T1207;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;24;69,60
+16.09.2026;T1208;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;34;32,30
+16.09.2026;T1209;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;35;38,50
+16.09.2026;T1210;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;12;43,20
+16.09.2026;T1211;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;49;17,15
+16.09.2026;T1212;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;16;23,20
+16.09.2026;T1213;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;12;34,80
+16.09.2026;T1214;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;21;19,95
+16.09.2026;T1215;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;22;24,20
+16.09.2026;T1216;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;7;25,20
+17.09.2026;T1217;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;75;26,25
+17.09.2026;T1218;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;29;42,05
+17.09.2026;T1219;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;25;72,50
+17.09.2026;T1220;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;36;34,20
+17.09.2026;T1221;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;32;35,20
+17.09.2026;T1222;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;10;36,00
+17.09.2026;T1223;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;49;17,15
+17.09.2026;T1224;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;23;33,35
+17.09.2026;T1225;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;17;49,30
+17.09.2026;T1226;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;27;25,65
+17.09.2026;T1227;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;26;28,60
+17.09.2026;T1228;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;8;28,80
+18.09.2026;T1229;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;71;24,85
+18.09.2026;T1230;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;31;44,95
+18.09.2026;T1231;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;29;84,10
+18.09.2026;T1232;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;47;44,65
+18.09.2026;T1233;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;41;45,10
+18.09.2026;T1234;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;15;54,00
+18.09.2026;T1235;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;47;16,45
+18.09.2026;T1236;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;28;40,60
+18.09.2026;T1237;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;19;55,10
+18.09.2026;T1238;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;27;25,65
+18.09.2026;T1239;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;26;28,60
+18.09.2026;T1240;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;9;32,40
+19.09.2026;T1241;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;81;28,35
+19.09.2026;T1242;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;36;52,20
+19.09.2026;T1243;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;24;69,60
+19.09.2026;T1244;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;45;42,75
+19.09.2026;T1245;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;43;47,30
+19.09.2026;T1246;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;14;50,40
+19.09.2026;T1247;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;73;25,55
+19.09.2026;T1248;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;28;40,60
+19.09.2026;T1249;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;16;46,40
+19.09.2026;T1250;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;31;29,45
+19.09.2026;T1251;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;36;39,60
+19.09.2026;T1252;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;9;32,40
+20.09.2026;T1253;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;91;31,85
+20.09.2026;T1254;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;32;46,40
+20.09.2026;T1255;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;33;95,70
+20.09.2026;T1256;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;40;38,00
+20.09.2026;T1257;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;45;49,50
+20.09.2026;T1258;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;12;43,20
+20.09.2026;T1259;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;59;20,65
+20.09.2026;T1260;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;28;40,60
+20.09.2026;T1261;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;15;43,50
+20.09.2026;T1262;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;33;31,35
+20.09.2026;T1263;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;32;35,20
+20.09.2026;T1264;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;10;36,00
+21.09.2026;T1265;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;55;19,25
+21.09.2026;T1266;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;26;37,70
+21.09.2026;T1267;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;19;55,10
+21.09.2026;T1268;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;38;36,10
+21.09.2026;T1269;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;34;37,40
+21.09.2026;T1270;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;9;32,40
+21.09.2026;T1271;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;37;12,95
+21.09.2026;T1272;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;16;23,20
+21.09.2026;T1273;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;10;29,00
+21.09.2026;T1274;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;23;21,85
+21.09.2026;T1275;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;22;24,20
+21.09.2026;T1276;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;6;21,60
+22.09.2026;T1277;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;58;20,30
+22.09.2026;T1278;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;24;34,80
+22.09.2026;T1279;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;22;63,80
+22.09.2026;T1280;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;32;30,40
+22.09.2026;T1281;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;28;30,80
+22.09.2026;T1282;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;10;36,00
+22.09.2026;T1283;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;35;12,25
+22.09.2026;T1284;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;17;24,65
+22.09.2026;T1285;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;15;43,50
+22.09.2026;T1286;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;26;24,70
+22.09.2026;T1287;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;17;18,70
+22.09.2026;T1288;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;7;25,20
+23.09.2026;T1289;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;64;22,40
+23.09.2026;T1290;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;30;43,50
+23.09.2026;T1291;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;24;69,60
+23.09.2026;T1292;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;31;29,45
+23.09.2026;T1293;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;35;38,50
+23.09.2026;T1294;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;9;32,40
+23.09.2026;T1295;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;53;18,55
+23.09.2026;T1296;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;15;21,75
+23.09.2026;T1297;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;15;43,50
+23.09.2026;T1298;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;24;22,80
+23.09.2026;T1299;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;24;26,40
+23.09.2026;T1300;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;8;28,80
+24.09.2026;T1301;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;65;22,75
+24.09.2026;T1302;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;27;39,15
+24.09.2026;T1303;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;24;69,60
+24.09.2026;T1304;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;41;38,95
+24.09.2026;T1305;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;40;44,00
+24.09.2026;T1306;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;9;32,40
+24.09.2026;T1307;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;41;14,35
+24.09.2026;T1308;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;20;29,00
+24.09.2026;T1309;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;14;40,60
+24.09.2026;T1310;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;22;20,90
+24.09.2026;T1311;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;20;22,00
+24.09.2026;T1312;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;8;28,80
+25.09.2026;T1313;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;71;24,85
+25.09.2026;T1314;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;37;53,65
+25.09.2026;T1315;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;29;84,10
+25.09.2026;T1316;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;36;34,20
+25.09.2026;T1317;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;46;50,60
+25.09.2026;T1318;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;12;43,20
+25.09.2026;T1319;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;46;16,10
+25.09.2026;T1320;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;21;30,45
+25.09.2026;T1321;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;15;43,50
+25.09.2026;T1322;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;26;24,70
+25.09.2026;T1323;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;30;33,00
+25.09.2026;T1324;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;10;36,00
+26.09.2026;T1325;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;116;40,60
+26.09.2026;T1326;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;36;52,20
+26.09.2026;T1327;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;34;98,60
+26.09.2026;T1328;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;62;58,90
+26.09.2026;T1329;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;44;48,40
+26.09.2026;T1330;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;15;54,00
+26.09.2026;T1331;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;57;19,95
+26.09.2026;T1332;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;28;40,60
+26.09.2026;T1333;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;19;55,10
+26.09.2026;T1334;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;32;30,40
+26.09.2026;T1335;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;36;39,60
+26.09.2026;T1336;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;10;36,00
+27.09.2026;T1337;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;83;29,05
+27.09.2026;T1338;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;31;44,95
+27.09.2026;T1339;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;29;84,10
+27.09.2026;T1340;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;56;53,20
+27.09.2026;T1341;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;44;48,40
+27.09.2026;T1342;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;16;57,60
+27.09.2026;T1343;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;54;18,90
+27.09.2026;T1344;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;29;42,05
+27.09.2026;T1345;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;22;63,80
+27.09.2026;T1346;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;38;36,10
+27.09.2026;T1347;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;32;35,20
+27.09.2026;T1348;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;8;28,80
+28.09.2026;T1349;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;66;23,10
+28.09.2026;T1350;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;25;36,25
+28.09.2026;T1351;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;19;55,10
+28.09.2026;T1352;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;33;31,35
+28.09.2026;T1353;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;24;26,40
+28.09.2026;T1354;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;11;39,60
+28.09.2026;T1355;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;36;12,60
+28.09.2026;T1356;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;15;21,75
+28.09.2026;T1357;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;14;40,60
+28.09.2026;T1358;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;26;24,70
+28.09.2026;T1359;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;20;22,00
+28.09.2026;T1360;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;6;21,60
+29.09.2026;T1361;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;77;26,95
+29.09.2026;T1362;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;27;39,15
+29.09.2026;T1363;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;18;52,20
+29.09.2026;T1364;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;31;29,45
+29.09.2026;T1365;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;27;29,70
+29.09.2026;T1366;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;12;43,20
+29.09.2026;T1367;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;35;12,25
+29.09.2026;T1368;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;18;26,10
+29.09.2026;T1369;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;10;29,00
+29.09.2026;T1370;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;25;23,75
+29.09.2026;T1371;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;23;25,30
+29.09.2026;T1372;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;7;25,20
+30.09.2026;T1373;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;69;24,15
+30.09.2026;T1374;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;29;42,05
+30.09.2026;T1375;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;19;55,10
+30.09.2026;T1376;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;33;31,35
+30.09.2026;T1377;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;29;31,90
+30.09.2026;T1378;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;9;32,40
+30.09.2026;T1379;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;43;15,05
+30.09.2026;T1380;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;19;27,55
+30.09.2026;T1381;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;16;46,40
+30.09.2026;T1382;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;22;20,90
+30.09.2026;T1383;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;23;25,30
+30.09.2026;T1384;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;7;25,20
+01.10.2026;T1385;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;74;25,90
+01.10.2026;T1386;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;34;49,30
+01.10.2026;T1387;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;18;52,20
+01.10.2026;T1388;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;37;35,15
+01.10.2026;T1389;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;28;30,80
+01.10.2026;T1390;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;9;32,40
+01.10.2026;T1391;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;47;16,45
+01.10.2026;T1392;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;17;24,65
+01.10.2026;T1393;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;13;37,70
+01.10.2026;T1394;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;25;23,75
+01.10.2026;T1395;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;19;20,90
+01.10.2026;T1396;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;6;21,60
+02.10.2026;T1397;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;86;30,10
+02.10.2026;T1398;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;33;47,85
+02.10.2026;T1399;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;24;69,60
+02.10.2026;T1400;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;50;47,50
+02.10.2026;T1401;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;40;44,00
+02.10.2026;T1402;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;14;50,40
+02.10.2026;T1403;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;60;21,00
+02.10.2026;T1404;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;25;36,25
+02.10.2026;T1405;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;18;52,20
+02.10.2026;T1406;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;31;29,45
+02.10.2026;T1407;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;27;29,70
+02.10.2026;T1408;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;8;28,80
+03.10.2026;T1409;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;95;33,25
+03.10.2026;T1410;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;38;55,10
+03.10.2026;T1411;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;32;92,80
+03.10.2026;T1412;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;62;58,90
+03.10.2026;T1413;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;45;49,50
+03.10.2026;T1414;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;14;50,40
+03.10.2026;T1415;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;54;18,90
+03.10.2026;T1416;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;24;34,80
+03.10.2026;T1417;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;23;66,70
+03.10.2026;T1418;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;39;37,05
+03.10.2026;T1419;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;27;29,70
+03.10.2026;T1420;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;11;39,60
+04.10.2026;T1421;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;102;35,70
+04.10.2026;T1422;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;38;55,10
+04.10.2026;T1423;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;30;87,00
+04.10.2026;T1424;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;51;48,45
+04.10.2026;T1425;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;44;48,40
+04.10.2026;T1426;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;17;61,20
+04.10.2026;T1427;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;69;24,15
+04.10.2026;T1428;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;31;44,95
+04.10.2026;T1429;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;22;63,80
+04.10.2026;T1430;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;38;36,10
+04.10.2026;T1431;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;26;28,60
+04.10.2026;T1432;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;9;32,40
+05.10.2026;T1433;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;61;21,35
+05.10.2026;T1434;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;23;33,35
+05.10.2026;T1435;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;16;46,40
+05.10.2026;T1436;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;37;35,15
+05.10.2026;T1437;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;31;34,10
+05.10.2026;T1438;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;9;32,40
+05.10.2026;T1439;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;46;16,10
+05.10.2026;T1440;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;18;26,10
+05.10.2026;T1441;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;14;40,60
+05.10.2026;T1442;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;26;24,70
+05.10.2026;T1443;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;16;17,60
+05.10.2026;T1444;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;6;21,60
+06.10.2026;T1445;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;67;23,45
+06.10.2026;T1446;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;25;36,25
+06.10.2026;T1447;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;23;66,70
+06.10.2026;T1448;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;41;38,95
+06.10.2026;T1449;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;36;39,60
+06.10.2026;T1450;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;11;39,60
+06.10.2026;T1451;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;35;12,25
+06.10.2026;T1452;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;21;30,45
+06.10.2026;T1453;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;11;31,90
+06.10.2026;T1454;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;25;23,75
+06.10.2026;T1455;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;20;22,00
+06.10.2026;T1456;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;6;21,60
+07.10.2026;T1457;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;55;19,25
+07.10.2026;T1458;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;26;37,70
+07.10.2026;T1459;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;19;55,10
+07.10.2026;T1460;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;40;38,00
+07.10.2026;T1461;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;26;28,60
+07.10.2026;T1462;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;11;39,60
+07.10.2026;T1463;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;48;16,80
+07.10.2026;T1464;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;20;29,00
+07.10.2026;T1465;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;12;34,80
+07.10.2026;T1466;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;22;20,90
+07.10.2026;T1467;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;23;25,30
+07.10.2026;T1468;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;6;21,60
+08.10.2026;T1469;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;71;24,85
+08.10.2026;T1470;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;31;44,95
+08.10.2026;T1471;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;19;55,10
+08.10.2026;T1472;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;34;32,30
+08.10.2026;T1473;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;32;35,20
+08.10.2026;T1474;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;11;39,60
+08.10.2026;T1475;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;54;18,90
+08.10.2026;T1476;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;23;33,35
+08.10.2026;T1477;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;14;40,60
+08.10.2026;T1478;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;25;23,75
+08.10.2026;T1479;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;19;20,90
+08.10.2026;T1480;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;8;28,80
+09.10.2026;T1481;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;97;33,95
+09.10.2026;T1482;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;33;47,85
+09.10.2026;T1483;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;26;75,40
+09.10.2026;T1484;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;47;44,65
+09.10.2026;T1485;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;41;45,10
+09.10.2026;T1486;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;12;43,20
+09.10.2026;T1487;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;64;22,40
+09.10.2026;T1488;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;26;37,70
+09.10.2026;T1489;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;15;43,50
+09.10.2026;T1490;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;24;22,80
+09.10.2026;T1491;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;28;30,80
+09.10.2026;T1492;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;9;32,40
+10.10.2026;T1493;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;84;29,40
+10.10.2026;T1494;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;48;69,60
+10.10.2026;T1495;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;33;95,70
+10.10.2026;T1496;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;59;56,05
+10.10.2026;T1497;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;51;56,10
+10.10.2026;T1498;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;14;50,40
+10.10.2026;T1499;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;55;19,25
+10.10.2026;T1500;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;30;43,50
+10.10.2026;T1501;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;21;60,90
+10.10.2026;T1502;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;35;33,25
+10.10.2026;T1503;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;32;35,20
+10.10.2026;T1504;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;8;28,80
+11.10.2026;T1505;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;111;38,85
+11.10.2026;T1506;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;41;59,45
+11.10.2026;T1507;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;28;81,20
+11.10.2026;T1508;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;46;43,70
+11.10.2026;T1509;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;38;41,80
+11.10.2026;T1510;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;16;57,60
+11.10.2026;T1511;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;51;17,85
+11.10.2026;T1512;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;24;34,80
+11.10.2026;T1513;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;20;58,00
+11.10.2026;T1514;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;32;30,40
+11.10.2026;T1515;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;33;36,30
+11.10.2026;T1516;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;10;36,00
+12.10.2026;T1517;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;52;18,20
+12.10.2026;T1518;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;30;43,50
+12.10.2026;T1519;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;22;63,80
+12.10.2026;T1520;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;36;34,20
+12.10.2026;T1521;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;34;37,40
+12.10.2026;T1522;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;10;36,00
+12.10.2026;T1523;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;46;16,10
+12.10.2026;T1524;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;14;20,30
+12.10.2026;T1525;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;13;37,70
+12.10.2026;T1526;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;18;17,10
+12.10.2026;T1527;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;20;22,00
+12.10.2026;T1528;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;5;18,00
+13.10.2026;T1529;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;59;20,65
+13.10.2026;T1530;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;28;40,60
+13.10.2026;T1531;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;18;52,20
+13.10.2026;T1532;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;37;35,15
+13.10.2026;T1533;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;33;36,30
+13.10.2026;T1534;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;10;36,00
+13.10.2026;T1535;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;44;15,40
+13.10.2026;T1536;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;21;30,45
+13.10.2026;T1537;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;11;31,90
+13.10.2026;T1538;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;21;19,95
+13.10.2026;T1539;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;24;26,40
+13.10.2026;T1540;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;6;21,60
+14.10.2026;T1541;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;59;20,65
+14.10.2026;T1542;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;24;34,80
+14.10.2026;T1543;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;17;49,30
+14.10.2026;T1544;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;36;34,20
+14.10.2026;T1545;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;38;41,80
+14.10.2026;T1546;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;10;36,00
+14.10.2026;T1547;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;38;13,30
+14.10.2026;T1548;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;16;23,20
+14.10.2026;T1549;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;13;37,70
+14.10.2026;T1550;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;27;25,65
+14.10.2026;T1551;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;20;22,00
+14.10.2026;T1552;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;7;25,20
+15.10.2026;T1553;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;82;28,70
+15.10.2026;T1554;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;34;49,30
+15.10.2026;T1555;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;20;58,00
+15.10.2026;T1556;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;39;37,05
+15.10.2026;T1557;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;33;36,30
+15.10.2026;T1558;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;11;39,60
+15.10.2026;T1559;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;49;17,15
+15.10.2026;T1560;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;23;33,35
+15.10.2026;T1561;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;14;40,60
+15.10.2026;T1562;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;24;22,80
+15.10.2026;T1563;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;22;24,20
+15.10.2026;T1564;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;7;25,20
+16.10.2026;T1565;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;84;29,40
+16.10.2026;T1566;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;37;53,65
+16.10.2026;T1567;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;21;60,90
+16.10.2026;T1568;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;39;37,05
+16.10.2026;T1569;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;43;47,30
+16.10.2026;T1570;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;12;43,20
+16.10.2026;T1571;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;62;21,70
+16.10.2026;T1572;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;27;39,15
+16.10.2026;T1573;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;18;52,20
+16.10.2026;T1574;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;32;30,40
+16.10.2026;T1575;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;21;23,10
+16.10.2026;T1576;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;9;32,40
+17.10.2026;T1577;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;94;32,90
+17.10.2026;T1578;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;44;63,80
+17.10.2026;T1579;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;27;78,30
+17.10.2026;T1580;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;58;55,10
+17.10.2026;T1581;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;44;48,40
+17.10.2026;T1582;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;12;43,20
+17.10.2026;T1583;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;58;20,30
+17.10.2026;T1584;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;24;34,80
+17.10.2026;T1585;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;21;60,90
+17.10.2026;T1586;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;39;37,05
+17.10.2026;T1587;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;33;36,30
+17.10.2026;T1588;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;11;39,60
+18.10.2026;T1589;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;108;37,80
+18.10.2026;T1590;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;42;60,90
+18.10.2026;T1591;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;23;66,70
+18.10.2026;T1592;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;41;38,95
+18.10.2026;T1593;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;43;47,30
+18.10.2026;T1594;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;16;57,60
+18.10.2026;T1595;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;53;18,55
+18.10.2026;T1596;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;22;31,90
+18.10.2026;T1597;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;18;52,20
+18.10.2026;T1598;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;29;27,55
+18.10.2026;T1599;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;32;35,20
+18.10.2026;T1600;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;9;32,40
+19.10.2026;T1601;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;53;18,55
+19.10.2026;T1602;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;29;42,05
+19.10.2026;T1603;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;19;55,10
+19.10.2026;T1604;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;34;32,30
+19.10.2026;T1605;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;28;30,80
+19.10.2026;T1606;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;11;39,60
+19.10.2026;T1607;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;47;16,45
+19.10.2026;T1608;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;20;29,00
+19.10.2026;T1609;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;14;40,60
+19.10.2026;T1610;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;18;17,10
+19.10.2026;T1611;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;18;19,80
+19.10.2026;T1612;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;6;21,60
+20.10.2026;T1613;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;60;21,00
+20.10.2026;T1614;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;26;37,70
+20.10.2026;T1615;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;19;55,10
+20.10.2026;T1616;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;39;37,05
+20.10.2026;T1617;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;31;34,10
+20.10.2026;T1618;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;8;28,80
+20.10.2026;T1619;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;42;14,70
+20.10.2026;T1620;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;22;31,90
+20.10.2026;T1621;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;14;40,60
+20.10.2026;T1622;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;26;24,70
+20.10.2026;T1623;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;22;24,20
+20.10.2026;T1624;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;8;28,80
+21.10.2026;T1625;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;78;27,30
+21.10.2026;T1626;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;26;37,70
+21.10.2026;T1627;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;20;58,00
+21.10.2026;T1628;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;34;32,30
+21.10.2026;T1629;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;28;30,80
+21.10.2026;T1630;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;10;36,00
+21.10.2026;T1631;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;48;16,80
+21.10.2026;T1632;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;22;31,90
+21.10.2026;T1633;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;15;43,50
+21.10.2026;T1634;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;20;19,00
+21.10.2026;T1635;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;23;25,30
+21.10.2026;T1636;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;8;28,80
+22.10.2026;T1637;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;63;22,05
+22.10.2026;T1638;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;24;34,80
+22.10.2026;T1639;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;20;58,00
+22.10.2026;T1640;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;45;42,75
+22.10.2026;T1641;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;28;30,80
+22.10.2026;T1642;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;11;39,60
+22.10.2026;T1643;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;48;16,80
+22.10.2026;T1644;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;22;31,90
+22.10.2026;T1645;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;13;37,70
+22.10.2026;T1646;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;30;28,50
+22.10.2026;T1647;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;18;19,80
+22.10.2026;T1648;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;6;21,60
+23.10.2026;T1649;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;71;24,85
+23.10.2026;T1650;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;33;47,85
+23.10.2026;T1651;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;20;58,00
+23.10.2026;T1652;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;51;48,45
+23.10.2026;T1653;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;39;42,90
+23.10.2026;T1654;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;14;50,40
+23.10.2026;T1655;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;44;15,40
+23.10.2026;T1656;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;20;29,00
+23.10.2026;T1657;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;17;49,30
+23.10.2026;T1658;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;28;26,60
+23.10.2026;T1659;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;21;23,10
+23.10.2026;T1660;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;8;28,80
+24.10.2026;T1661;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;108;37,80
+24.10.2026;T1662;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;46;66,70
+24.10.2026;T1663;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;29;84,10
+24.10.2026;T1664;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;56;53,20
+24.10.2026;T1665;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;50;55,00
+24.10.2026;T1666;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;15;54,00
+24.10.2026;T1667;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;65;22,75
+24.10.2026;T1668;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;27;39,15
+24.10.2026;T1669;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;22;63,80
+24.10.2026;T1670;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;36;34,20
+24.10.2026;T1671;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;25;27,50
+24.10.2026;T1672;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;9;32,40
+25.10.2026;T1673;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;96;33,60
+25.10.2026;T1674;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;46;66,70
+25.10.2026;T1675;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;32;92,80
+25.10.2026;T1676;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;41;38,95
+25.10.2026;T1677;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;45;49,50
+25.10.2026;T1678;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;14;50,40
+25.10.2026;T1679;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;64;22,40
+25.10.2026;T1680;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;25;36,25
+25.10.2026;T1681;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;22;63,80
+25.10.2026;T1682;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;36;34,20
+25.10.2026;T1683;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;28;30,80
+25.10.2026;T1684;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;10;36,00
+26.10.2026;T1685;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;71;24,85
+26.10.2026;T1686;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;21;30,45
+26.10.2026;T1687;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;20;58,00
+26.10.2026;T1688;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;35;33,25
+26.10.2026;T1689;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;33;36,30
+26.10.2026;T1690;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;8;28,80
+26.10.2026;T1691;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;40;14,00
+26.10.2026;T1692;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;15;21,75
+26.10.2026;T1693;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;14;40,60
+26.10.2026;T1694;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;25;23,75
+26.10.2026;T1695;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;20;22,00
+26.10.2026;T1696;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;7;25,20
+27.10.2026;T1697;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;69;24,15
+27.10.2026;T1698;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;22;31,90
+27.10.2026;T1699;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;22;63,80
+27.10.2026;T1700;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;28;26,60
+27.10.2026;T1701;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;31;34,10
+27.10.2026;T1702;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;9;32,40
+27.10.2026;T1703;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;45;15,75
+27.10.2026;T1704;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;17;24,65
+27.10.2026;T1705;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;14;40,60
+27.10.2026;T1706;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;26;24,70
+27.10.2026;T1707;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;21;23,10
+27.10.2026;T1708;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;6;21,60
+28.10.2026;T1709;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;59;20,65
+28.10.2026;T1710;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;34;49,30
+28.10.2026;T1711;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;18;52,20
+28.10.2026;T1712;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;41;38,95
+28.10.2026;T1713;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;33;36,30
+28.10.2026;T1714;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;12;43,20
+28.10.2026;T1715;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;49;17,15
+28.10.2026;T1716;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;18;26,10
+28.10.2026;T1717;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;16;46,40
+28.10.2026;T1718;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;21;19,95
+28.10.2026;T1719;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;20;22,00
+28.10.2026;T1720;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;6;21,60
+29.10.2026;T1721;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;81;28,35
+29.10.2026;T1722;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;33;47,85
+29.10.2026;T1723;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;23;66,70
+29.10.2026;T1724;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;39;37,05
+29.10.2026;T1725;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;31;34,10
+29.10.2026;T1726;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;13;46,80
+29.10.2026;T1727;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;44;15,40
+29.10.2026;T1728;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;17;24,65
+29.10.2026;T1729;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;16;46,40
+29.10.2026;T1730;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;24;22,80
+29.10.2026;T1731;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;23;25,30
+29.10.2026;T1732;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;8;28,80
+30.10.2026;T1733;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;88;30,80
+30.10.2026;T1734;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;37;53,65
+30.10.2026;T1735;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;27;78,30
+30.10.2026;T1736;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;50;47,50
+30.10.2026;T1737;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;45;49,50
+30.10.2026;T1738;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;11;39,60
+30.10.2026;T1739;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;62;21,70
+30.10.2026;T1740;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;26;37,70
+30.10.2026;T1741;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;13;37,70
+30.10.2026;T1742;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;27;25,65
+30.10.2026;T1743;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;24;26,40
+30.10.2026;T1744;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;9;32,40
+31.10.2026;T1745;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;80;28,00
+31.10.2026;T1746;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;38;55,10
+31.10.2026;T1747;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;32;92,80
+31.10.2026;T1748;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;53;50,35
+31.10.2026;T1749;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;54;59,40
+31.10.2026;T1750;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;12;43,20
+31.10.2026;T1751;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;77;26,95
+31.10.2026;T1752;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;28;40,60
+31.10.2026;T1753;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;20;58,00
+31.10.2026;T1754;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;35;33,25
+31.10.2026;T1755;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;30;33,00
+31.10.2026;T1756;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;8;28,80
+01.11.2026;T1757;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;99;34,65
+01.11.2026;T1758;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;33;47,85
+01.11.2026;T1759;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;33;95,70
+01.11.2026;T1760;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;56;53,20
+01.11.2026;T1761;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;37;40,70
+01.11.2026;T1762;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;16;57,60
+01.11.2026;T1763;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;72;25,20
+01.11.2026;T1764;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;25;36,25
+01.11.2026;T1765;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;19;55,10
+01.11.2026;T1766;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;32;30,40
+01.11.2026;T1767;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;34;37,40
+01.11.2026;T1768;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;10;36,00
+02.11.2026;T1769;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;55;19,25
+02.11.2026;T1770;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;27;39,15
+02.11.2026;T1771;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;16;46,40
+02.11.2026;T1772;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;34;32,30
+02.11.2026;T1773;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;27;29,70
+02.11.2026;T1774;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;9;32,40
+02.11.2026;T1775;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;38;13,30
+02.11.2026;T1776;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;20;29,00
+02.11.2026;T1777;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;14;40,60
+02.11.2026;T1778;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;19;18,05
+02.11.2026;T1779;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;22;24,20
+02.11.2026;T1780;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;6;21,60
+03.11.2026;T1781;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;69;24,15
+03.11.2026;T1782;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;23;33,35
+03.11.2026;T1783;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;20;58,00
+03.11.2026;T1784;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;32;30,40
+03.11.2026;T1785;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;27;29,70
+03.11.2026;T1786;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;8;28,80
+03.11.2026;T1787;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;42;14,70
+03.11.2026;T1788;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;21;30,45
+03.11.2026;T1789;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;11;31,90
+03.11.2026;T1790;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;25;23,75
+03.11.2026;T1791;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;22;24,20
+03.11.2026;T1792;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;6;21,60
+04.11.2026;T1793;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;62;21,70
+04.11.2026;T1794;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;26;37,70
+04.11.2026;T1795;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;22;63,80
+04.11.2026;T1796;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;39;37,05
+04.11.2026;T1797;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;30;33,00
+04.11.2026;T1798;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;10;36,00
+04.11.2026;T1799;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;52;18,20
+04.11.2026;T1800;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;20;29,00
+04.11.2026;T1801;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;12;34,80
+04.11.2026;T1802;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;21;19,95
+04.11.2026;T1803;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;18;19,80
+04.11.2026;T1804;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;6;21,60
+05.11.2026;T1805;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;77;26,95
+05.11.2026;T1806;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;26;37,70
+05.11.2026;T1807;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;24;69,60
+05.11.2026;T1808;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;37;35,15
+05.11.2026;T1809;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;37;40,70
+05.11.2026;T1810;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;13;46,80
+05.11.2026;T1811;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;56;19,60
+05.11.2026;T1812;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;18;26,10
+05.11.2026;T1813;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;16;46,40
+05.11.2026;T1814;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;21;19,95
+05.11.2026;T1815;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;21;23,10
+05.11.2026;T1816;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;8;28,80
+06.11.2026;T1817;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;67;23,45
+06.11.2026;T1818;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;29;42,05
+06.11.2026;T1819;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;30;87,00
+06.11.2026;T1820;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;40;38,00
+06.11.2026;T1821;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;38;41,80
+06.11.2026;T1822;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;13;46,80
+06.11.2026;T1823;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;56;19,60
+06.11.2026;T1824;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;23;33,35
+06.11.2026;T1825;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;17;49,30
+06.11.2026;T1826;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;29;27,55
+06.11.2026;T1827;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;27;29,70
+06.11.2026;T1828;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;7;25,20
+07.11.2026;T1829;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;89;31,15
+07.11.2026;T1830;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;46;66,70
+07.11.2026;T1831;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;27;78,30
+07.11.2026;T1832;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;43;40,85
+07.11.2026;T1833;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;46;50,60
+07.11.2026;T1834;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;14;50,40
+07.11.2026;T1835;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;59;20,65
+07.11.2026;T1836;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;24;34,80
+07.11.2026;T1837;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;16;46,40
+07.11.2026;T1838;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;40;38,00
+07.11.2026;T1839;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;35;38,50
+07.11.2026;T1840;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;11;39,60
+08.11.2026;T1841;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;82;28,70
+08.11.2026;T1842;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;46;66,70
+08.11.2026;T1843;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;26;75,40
+08.11.2026;T1844;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;50;47,50
+08.11.2026;T1845;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;45;49,50
+08.11.2026;T1846;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;15;54,00
+08.11.2026;T1847;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;64;22,40
+08.11.2026;T1848;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;27;39,15
+08.11.2026;T1849;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;17;49,30
+08.11.2026;T1850;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;36;34,20
+08.11.2026;T1851;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;28;30,80
+08.11.2026;T1852;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;11;39,60
+09.11.2026;T1853;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;69;24,15
+09.11.2026;T1854;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;26;37,70
+09.11.2026;T1855;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;20;58,00
+09.11.2026;T1856;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;34;32,30
+09.11.2026;T1857;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;32;35,20
+09.11.2026;T1858;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;8;28,80
+09.11.2026;T1859;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;41;14,35
+09.11.2026;T1860;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;19;27,55
+09.11.2026;T1861;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;10;29,00
+09.11.2026;T1862;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;21;19,95
+09.11.2026;T1863;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;18;19,80
+09.11.2026;T1864;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;7;25,20
+10.11.2026;T1865;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;54;18,90
+10.11.2026;T1866;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;31;44,95
+10.11.2026;T1867;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;20;58,00
+10.11.2026;T1868;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;39;37,05
+10.11.2026;T1869;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;25;27,50
+10.11.2026;T1870;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;9;32,40
+10.11.2026;T1871;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;51;17,85
+10.11.2026;T1872;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;18;26,10
+10.11.2026;T1873;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;15;43,50
+10.11.2026;T1874;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;27;25,65
+10.11.2026;T1875;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;19;20,90
+10.11.2026;T1876;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;7;25,20
+11.11.2026;T1877;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;63;22,05
+11.11.2026;T1878;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;28;40,60
+11.11.2026;T1879;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;24;69,60
+11.11.2026;T1880;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;30;28,50
+11.11.2026;T1881;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;32;35,20
+11.11.2026;T1882;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;8;28,80
+11.11.2026;T1883;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;45;15,75
+11.11.2026;T1884;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;18;26,10
+11.11.2026;T1885;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;15;43,50
+11.11.2026;T1886;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;25;23,75
+11.11.2026;T1887;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;17;18,70
+11.11.2026;T1888;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;7;25,20
+12.11.2026;T1889;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;85;29,75
+12.11.2026;T1890;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;31;44,95
+12.11.2026;T1891;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;22;63,80
+12.11.2026;T1892;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;32;30,40
+12.11.2026;T1893;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;28;30,80
+12.11.2026;T1894;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;9;32,40
+12.11.2026;T1895;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;41;14,35
+12.11.2026;T1896;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;19;27,55
+12.11.2026;T1897;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;17;49,30
+12.11.2026;T1898;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;29;27,55
+12.11.2026;T1899;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;23;25,30
+12.11.2026;T1900;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;8;28,80
+13.11.2026;T1901;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;94;32,90
+13.11.2026;T1902;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;37;53,65
+13.11.2026;T1903;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;20;58,00
+13.11.2026;T1904;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;47;44,65
+13.11.2026;T1905;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;32;35,20
+13.11.2026;T1906;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;12;43,20
+13.11.2026;T1907;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;63;22,05
+13.11.2026;T1908;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;25;36,25
+13.11.2026;T1909;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;18;52,20
+13.11.2026;T1910;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;31;29,45
+13.11.2026;T1911;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;25;27,50
+13.11.2026;T1912;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;8;28,80
+14.11.2026;T1913;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;110;38,50
+14.11.2026;T1914;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;40;58,00
+14.11.2026;T1915;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;35;101,50
+14.11.2026;T1916;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;49;46,55
+14.11.2026;T1917;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;46;50,60
+14.11.2026;T1918;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;12;43,20
+14.11.2026;T1919;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;76;26,60
+14.11.2026;T1920;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;32;46,40
+14.11.2026;T1921;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;20;58,00
+14.11.2026;T1922;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;31;29,45
+14.11.2026;T1923;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;29;31,90
+14.11.2026;T1924;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;11;39,60
+15.11.2026;T1925;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;76;26,60
+15.11.2026;T1926;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;44;63,80
+15.11.2026;T1927;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;23;66,70
+15.11.2026;T1928;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;41;38,95
+15.11.2026;T1929;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;51;56,10
+15.11.2026;T1930;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;15;54,00
+15.11.2026;T1931;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;55;19,25
+15.11.2026;T1932;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;22;31,90
+15.11.2026;T1933;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;16;46,40
+15.11.2026;T1934;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;31;29,45
+15.11.2026;T1935;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;32;35,20
+15.11.2026;T1936;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;9;32,40
+16.11.2026;T1937;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;64;22,40
+16.11.2026;T1938;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;26;37,70
+16.11.2026;T1939;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;22;63,80
+16.11.2026;T1940;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;37;35,15
+16.11.2026;T1941;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;27;29,70
+16.11.2026;T1942;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;11;39,60
+16.11.2026;T1943;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;37;12,95
+16.11.2026;T1944;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;19;27,55
+16.11.2026;T1945;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;14;40,60
+16.11.2026;T1946;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;23;21,85
+16.11.2026;T1947;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;17;18,70
+16.11.2026;T1948;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;6;21,60
+17.11.2026;T1949;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;71;24,85
+17.11.2026;T1950;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;23;33,35
+17.11.2026;T1951;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;18;52,20
+17.11.2026;T1952;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;35;33,25
+17.11.2026;T1953;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;24;26,40
+17.11.2026;T1954;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;8;28,80
+17.11.2026;T1955;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;48;16,80
+17.11.2026;T1956;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;15;21,75
+17.11.2026;T1957;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;11;31,90
+17.11.2026;T1958;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;24;22,80
+17.11.2026;T1959;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;18;19,80
+17.11.2026;T1960;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;5;18,00
+18.11.2026;T1961;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;74;25,90
+18.11.2026;T1962;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;31;44,95
+18.11.2026;T1963;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;24;69,60
+18.11.2026;T1964;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;43;40,85
+18.11.2026;T1965;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;30;33,00
+18.11.2026;T1966;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;11;39,60
+18.11.2026;T1967;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;43;15,05
+18.11.2026;T1968;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;21;30,45
+18.11.2026;T1969;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;12;34,80
+18.11.2026;T1970;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;29;27,55
+18.11.2026;T1971;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;25;27,50
+18.11.2026;T1972;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;7;25,20
+19.11.2026;T1973;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;75;26,25
+19.11.2026;T1974;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;34;49,30
+19.11.2026;T1975;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;22;63,80
+19.11.2026;T1976;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;45;42,75
+19.11.2026;T1977;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;33;36,30
+19.11.2026;T1978;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;10;36,00
+19.11.2026;T1979;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;54;18,90
+19.11.2026;T1980;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;21;30,45
+19.11.2026;T1981;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;12;34,80
+19.11.2026;T1982;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;29;27,55
+19.11.2026;T1983;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;18;19,80
+19.11.2026;T1984;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;7;25,20
+20.11.2026;T1985;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;77;26,95
+20.11.2026;T1986;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;40;58,00
+20.11.2026;T1987;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;25;72,50
+20.11.2026;T1988;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;38;36,10
+20.11.2026;T1989;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;35;38,50
+20.11.2026;T1990;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;13;46,80
+20.11.2026;T1991;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;47;16,45
+20.11.2026;T1992;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;23;33,35
+20.11.2026;T1993;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;18;52,20
+20.11.2026;T1994;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;33;31,35
+20.11.2026;T1995;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;24;26,40
+20.11.2026;T1996;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;8;28,80
+21.11.2026;T1997;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;98;34,30
+21.11.2026;T1998;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;41;59,45
+21.11.2026;T1999;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;29;84,10
+21.11.2026;T2000;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;50;47,50
+21.11.2026;T2001;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;42;46,20
+21.11.2026;T2002;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;15;54,00
+21.11.2026;T2003;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;75;26,25
+21.11.2026;T2004;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;24;34,80
+21.11.2026;T2005;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;20;58,00
+21.11.2026;T2006;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;34;32,30
+21.11.2026;T2007;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;34;37,40
+21.11.2026;T2008;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;9;32,40
+22.11.2026;T2009;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;94;32,90
+22.11.2026;T2010;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;41;59,45
+22.11.2026;T2011;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;27;78,30
+22.11.2026;T2012;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;40;38,00
+22.11.2026;T2013;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;52;57,20
+22.11.2026;T2014;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;16;57,60
+22.11.2026;T2015;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;68;23,80
+22.11.2026;T2016;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;22;31,90
+22.11.2026;T2017;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;20;58,00
+22.11.2026;T2018;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;29;27,55
+22.11.2026;T2019;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;33;36,30
+22.11.2026;T2020;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;9;32,40
+23.11.2026;T2021;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;58;20,30
+23.11.2026;T2022;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;28;40,60
+23.11.2026;T2023;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;20;58,00
+23.11.2026;T2024;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;32;30,40
+23.11.2026;T2025;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;28;30,80
+23.11.2026;T2026;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;11;39,60
+23.11.2026;T2027;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;47;16,45
+23.11.2026;T2028;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;17;24,65
+23.11.2026;T2029;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;11;31,90
+23.11.2026;T2030;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;18;17,10
+23.11.2026;T2031;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;20;22,00
+23.11.2026;T2032;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;5;18,00
+24.11.2026;T2033;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;55;19,25
+24.11.2026;T2034;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;25;36,25
+24.11.2026;T2035;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;18;52,20
+24.11.2026;T2036;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;37;35,15
+24.11.2026;T2037;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;33;36,30
+24.11.2026;T2038;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;10;36,00
+24.11.2026;T2039;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;46;16,10
+24.11.2026;T2040;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;19;27,55
+24.11.2026;T2041;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;15;43,50
+24.11.2026;T2042;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;27;25,65
+24.11.2026;T2043;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;17;18,70
+24.11.2026;T2044;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;7;25,20
+25.11.2026;T2045;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;80;28,00
+25.11.2026;T2046;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;25;36,25
+25.11.2026;T2047;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;23;66,70
+25.11.2026;T2048;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;41;38,95
+25.11.2026;T2049;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;29;31,90
+25.11.2026;T2050;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;10;36,00
+25.11.2026;T2051;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;43;15,05
+25.11.2026;T2052;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;15;21,75
+25.11.2026;T2053;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;12;34,80
+25.11.2026;T2054;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;25;23,75
+25.11.2026;T2055;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;25;27,50
+25.11.2026;T2056;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;8;28,80
+26.11.2026;T2057;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;65;22,75
+26.11.2026;T2058;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;25;36,25
+26.11.2026;T2059;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;19;55,10
+26.11.2026;T2060;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;40;38,00
+26.11.2026;T2061;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;28;30,80
+26.11.2026;T2062;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;10;36,00
+26.11.2026;T2063;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;51;17,85
+26.11.2026;T2064;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;20;29,00
+26.11.2026;T2065;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;13;37,70
+26.11.2026;T2066;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;30;28,50
+26.11.2026;T2067;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;27;29,70
+26.11.2026;T2068;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;8;28,80
+27.11.2026;T2069;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;83;29,05
+27.11.2026;T2070;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;37;53,65
+27.11.2026;T2071;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;25;72,50
+27.11.2026;T2072;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;45;42,75
+27.11.2026;T2073;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;45;49,50
+27.11.2026;T2074;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;14;50,40
+27.11.2026;T2075;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;49;17,15
+27.11.2026;T2076;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;27;39,15
+27.11.2026;T2077;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;16;46,40
+27.11.2026;T2078;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;27;25,65
+27.11.2026;T2079;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;22;24,20
+27.11.2026;T2080;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;8;28,80
+28.11.2026;T2081;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;81;28,35
+28.11.2026;T2082;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;48;69,60
+28.11.2026;T2083;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;32;92,80
+28.11.2026;T2084;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;55;52,25
+28.11.2026;T2085;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;48;52,80
+28.11.2026;T2086;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;15;54,00
+28.11.2026;T2087;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;77;26,95
+28.11.2026;T2088;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;31;44,95
+28.11.2026;T2089;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;18;52,20
+28.11.2026;T2090;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;39;37,05
+28.11.2026;T2091;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;28;30,80
+28.11.2026;T2092;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;10;36,00
+29.11.2026;T2093;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;109;38,15
+29.11.2026;T2094;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;44;63,80
+29.11.2026;T2095;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;25;72,50
+29.11.2026;T2096;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;52;49,40
+29.11.2026;T2097;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;37;40,70
+29.11.2026;T2098;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;14;50,40
+29.11.2026;T2099;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;57;19,95
+29.11.2026;T2100;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;24;34,80
+29.11.2026;T2101;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;22;63,80
+29.11.2026;T2102;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;30;28,50
+29.11.2026;T2103;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;30;33,00
+29.11.2026;T2104;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;9;32,40
+30.11.2026;T2105;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;67;23,45
+30.11.2026;T2106;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;26;37,70
+30.11.2026;T2107;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;20;58,00
+30.11.2026;T2108;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;38;36,10
+30.11.2026;T2109;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;31;34,10
+30.11.2026;T2110;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;11;39,60
+30.11.2026;T2111;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;44;15,40
+30.11.2026;T2112;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;15;21,75
+30.11.2026;T2113;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;13;37,70
+30.11.2026;T2114;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;25;23,75
+30.11.2026;T2115;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;20;22,00
+30.11.2026;T2116;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;7;25,20
+01.12.2026;T2117;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;68;23,80
+01.12.2026;T2118;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;25;36,25
+01.12.2026;T2119;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;19;55,10
+01.12.2026;T2120;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;38;36,10
+01.12.2026;T2121;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;35;38,50
+01.12.2026;T2122;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;10;36,00
+01.12.2026;T2123;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;37;12,95
+01.12.2026;T2124;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;18;26,10
+01.12.2026;T2125;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;13;37,70
+01.12.2026;T2126;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;27;25,65
+01.12.2026;T2127;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;17;18,70
+01.12.2026;T2128;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;7;25,20
+02.12.2026;T2129;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;60;21,00
+02.12.2026;T2130;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;31;44,95
+02.12.2026;T2131;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;19;55,10
+02.12.2026;T2132;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;41;38,95
+02.12.2026;T2133;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;30;33,00
+02.12.2026;T2134;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;9;32,40
+02.12.2026;T2135;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;42;14,70
+02.12.2026;T2136;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;18;26,10
+02.12.2026;T2137;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;16;46,40
+02.12.2026;T2138;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;29;27,55
+02.12.2026;T2139;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;23;25,30
+02.12.2026;T2140;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;7;25,20
+03.12.2026;T2141;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;66;23,10
+03.12.2026;T2142;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;28;40,60
+03.12.2026;T2143;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;20;58,00
+03.12.2026;T2144;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;41;38,95
+03.12.2026;T2145;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;31;34,10
+03.12.2026;T2146;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;9;32,40
+03.12.2026;T2147;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;45;15,75
+03.12.2026;T2148;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;22;31,90
+03.12.2026;T2149;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;17;49,30
+03.12.2026;T2150;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;23;21,85
+03.12.2026;T2151;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;22;24,20
+03.12.2026;T2152;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;7;25,20
+04.12.2026;T2153;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;96;33,60
+04.12.2026;T2154;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;34;49,30
+04.12.2026;T2155;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;28;81,20
+04.12.2026;T2156;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;48;45,60
+04.12.2026;T2157;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;46;50,60
+04.12.2026;T2158;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;11;39,60
+04.12.2026;T2159;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;54;18,90
+04.12.2026;T2160;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;25;36,25
+04.12.2026;T2161;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;18;52,20
+04.12.2026;T2162;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;35;33,25
+04.12.2026;T2163;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;31;34,10
+04.12.2026;T2164;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;7;25,20
+05.12.2026;T2165;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;96;33,60
+05.12.2026;T2166;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;33;47,85
+05.12.2026;T2167;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;27;78,30
+05.12.2026;T2168;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;42;39,90
+05.12.2026;T2169;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;47;51,70
+05.12.2026;T2170;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;15;54,00
+05.12.2026;T2171;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;68;23,80
+05.12.2026;T2172;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;25;36,25
+05.12.2026;T2173;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;18;52,20
+05.12.2026;T2174;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;29;27,55
+05.12.2026;T2175;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;31;34,10
+05.12.2026;T2176;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;11;39,60
+06.12.2026;T2177;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;88;30,80
+06.12.2026;T2178;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;42;60,90
+06.12.2026;T2179;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;28;81,20
+06.12.2026;T2180;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;48;45,60
+06.12.2026;T2181;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;36;39,60
+06.12.2026;T2182;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;12;43,20
+06.12.2026;T2183;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;60;21,00
+06.12.2026;T2184;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;27;39,15
+06.12.2026;T2185;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;22;63,80
+06.12.2026;T2186;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;40;38,00
+06.12.2026;T2187;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;29;31,90
+06.12.2026;T2188;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;10;36,00
+07.12.2026;T2189;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;68;23,80
+07.12.2026;T2190;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;30;43,50
+07.12.2026;T2191;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;16;46,40
+07.12.2026;T2192;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;31;29,45
+07.12.2026;T2193;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;30;33,00
+07.12.2026;T2194;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;10;36,00
+07.12.2026;T2195;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;35;12,25
+07.12.2026;T2196;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;18;26,10
+07.12.2026;T2197;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;14;40,60
+07.12.2026;T2198;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;18;17,10
+07.12.2026;T2199;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;17;18,70
+07.12.2026;T2200;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;6;21,60
+08.12.2026;T2201;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;68;23,80
+08.12.2026;T2202;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;30;43,50
+08.12.2026;T2203;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;20;58,00
+08.12.2026;T2204;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;33;31,35
+08.12.2026;T2205;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;13;14,30
+08.12.2026;T2206;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;11;39,60
+08.12.2026;T2207;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;35;12,25
+08.12.2026;T2208;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;18;26,10
+08.12.2026;T2209;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;14;40,60
+08.12.2026;T2210;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;20;19,00
+08.12.2026;T2211;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;11;12,10
+08.12.2026;T2212;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;5;18,00
+09.12.2026;T2213;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;68;23,80
+09.12.2026;T2214;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;27;39,15
+09.12.2026;T2215;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;23;66,70
+09.12.2026;T2216;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;40;38,00
+09.12.2026;T2217;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;19;20,90
+09.12.2026;T2218;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;12;43,20
+09.12.2026;T2219;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;52;18,20
+09.12.2026;T2220;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;23;33,35
+09.12.2026;T2221;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;14;40,60
+09.12.2026;T2222;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;20;19,00
+09.12.2026;T2223;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;10;11,00
+09.12.2026;T2224;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;7;25,20
+10.12.2026;T2225;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;70;24,50
+10.12.2026;T2226;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;36;52,20
+10.12.2026;T2227;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;18;52,20
+10.12.2026;T2228;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;36;34,20
+10.12.2026;T2229;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;16;17,60
+10.12.2026;T2230;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;10;36,00
+10.12.2026;T2231;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;51;17,85
+10.12.2026;T2232;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;23;33,35
+10.12.2026;T2233;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;12;34,80
+10.12.2026;T2234;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;23;21,85
+10.12.2026;T2235;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;10;11,00
+10.12.2026;T2236;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;7;25,20
+11.12.2026;T2237;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;82;28,70
+11.12.2026;T2238;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;34;49,30
+11.12.2026;T2239;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;23;66,70
+11.12.2026;T2240;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;43;40,85
+11.12.2026;T2241;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;19;20,90
+11.12.2026;T2242;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;11;39,60
+11.12.2026;T2243;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;59;20,65
+11.12.2026;T2244;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;25;36,25
+11.12.2026;T2245;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;19;55,10
+11.12.2026;T2246;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;35;33,25
+11.12.2026;T2247;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;15;16,50
+11.12.2026;T2248;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;7;25,20
+12.12.2026;T2249;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;82;28,70
+12.12.2026;T2250;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;34;49,30
+12.12.2026;T2251;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;28;81,20
+12.12.2026;T2252;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;47;44,65
+12.12.2026;T2253;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;24;26,40
+12.12.2026;T2254;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;15;54,00
+12.12.2026;T2255;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;55;19,25
+12.12.2026;T2256;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;32;46,40
+12.12.2026;T2257;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;20;58,00
+12.12.2026;T2258;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;40;38,00
+12.12.2026;T2259;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;14;15,40
+12.12.2026;T2260;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;8;28,80
+13.12.2026;T2261;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;91;31,85
+13.12.2026;T2262;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;45;65,25
+13.12.2026;T2263;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;24;69,60
+13.12.2026;T2264;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;46;43,70
+13.12.2026;T2265;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;23;25,30
+13.12.2026;T2266;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;13;46,80
+13.12.2026;T2267;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;53;18,55
+13.12.2026;T2268;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;23;33,35
+13.12.2026;T2269;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;18;52,20
+13.12.2026;T2270;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;34;32,30
+13.12.2026;T2271;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;14;15,40
+13.12.2026;T2272;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;8;28,80
+14.12.2026;T2273;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;56;19,60
+14.12.2026;T2274;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;24;34,80
+14.12.2026;T2275;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;18;52,20
+14.12.2026;T2276;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;31;29,45
+14.12.2026;T2277;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;13;14,30
+14.12.2026;T2278;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;10;36,00
+14.12.2026;T2279;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;33;11,55
+14.12.2026;T2280;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;19;27,55
+14.12.2026;T2281;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;11;31,90
+14.12.2026;T2282;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;19;18,05
+14.12.2026;T2283;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;11;12,10
+14.12.2026;T2284;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;7;25,20
+15.12.2026;T2285;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;74;25,90
+15.12.2026;T2286;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;27;39,15
+15.12.2026;T2287;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;17;49,30
+15.12.2026;T2288;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;35;33,25
+15.12.2026;T2289;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;17;18,70
+15.12.2026;T2290;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;8;28,80
+15.12.2026;T2291;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;38;13,30
+15.12.2026;T2292;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;20;29,00
+15.12.2026;T2293;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;13;37,70
+15.12.2026;T2294;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;19;18,05
+15.12.2026;T2295;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;13;14,30
+15.12.2026;T2296;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;6;21,60
+16.12.2026;T2297;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;79;27,65
+16.12.2026;T2298;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;27;39,15
+16.12.2026;T2299;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;18;52,20
+16.12.2026;T2300;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;43;40,85
+16.12.2026;T2301;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;17;18,70
+16.12.2026;T2302;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;8;28,80
+16.12.2026;T2303;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;49;17,15
+16.12.2026;T2304;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;18;26,10
+16.12.2026;T2305;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;13;37,70
+16.12.2026;T2306;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;28;26,60
+16.12.2026;T2307;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;12;13,20
+16.12.2026;T2308;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;6;21,60
+17.12.2026;T2309;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;84;29,40
+17.12.2026;T2310;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;24;34,80
+17.12.2026;T2311;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;22;63,80
+17.12.2026;T2312;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;44;41,80
+17.12.2026;T2313;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;17;18,70
+17.12.2026;T2314;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;12;43,20
+17.12.2026;T2315;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;47;16,45
+17.12.2026;T2316;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;17;24,65
+17.12.2026;T2317;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;17;49,30
+17.12.2026;T2318;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;23;21,85
+17.12.2026;T2319;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;11;12,10
+17.12.2026;T2320;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;7;25,20
+18.12.2026;T2321;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;90;31,50
+18.12.2026;T2322;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;39;56,55
+18.12.2026;T2323;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;22;63,80
+18.12.2026;T2324;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;40;38,00
+18.12.2026;T2325;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;25;27,50
+18.12.2026;T2326;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;10;36,00
+18.12.2026;T2327;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;48;16,80
+18.12.2026;T2328;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;22;31,90
+18.12.2026;T2329;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;17;49,30
+18.12.2026;T2330;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;33;31,35
+18.12.2026;T2331;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;16;17,60
+18.12.2026;T2332;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;8;28,80
+19.12.2026;T2333;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;104;36,40
+19.12.2026;T2334;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;43;62,35
+19.12.2026;T2335;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;34;98,60
+19.12.2026;T2336;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;42;39,90
+19.12.2026;T2337;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;21;23,10
+19.12.2026;T2338;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;14;50,40
+19.12.2026;T2339;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;60;21,00
+19.12.2026;T2340;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;23;33,35
+19.12.2026;T2341;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;18;52,20
+19.12.2026;T2342;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;39;37,05
+19.12.2026;T2343;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;16;17,60
+19.12.2026;T2344;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;11;39,60
+20.12.2026;T2345;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;94;32,90
+20.12.2026;T2346;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;34;49,30
+20.12.2026;T2347;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;29;84,10
+20.12.2026;T2348;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;42;39,90
+20.12.2026;T2349;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;22;24,20
+20.12.2026;T2350;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;12;43,20
+20.12.2026;T2351;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;53;18,55
+20.12.2026;T2352;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;22;31,90
+20.12.2026;T2353;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;21;60,90
+20.12.2026;T2354;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;32;30,40
+20.12.2026;T2355;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;14;15,40
+20.12.2026;T2356;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;10;36,00
+21.12.2026;T2357;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;56;19,60
+21.12.2026;T2358;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;29;42,05
+21.12.2026;T2359;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;20;58,00
+21.12.2026;T2360;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;36;34,20
+21.12.2026;T2361;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;13;14,30
+21.12.2026;T2362;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;9;32,40
+21.12.2026;T2363;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;43;15,05
+21.12.2026;T2364;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;17;24,65
+21.12.2026;T2365;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;13;37,70
+21.12.2026;T2366;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;18;17,10
+21.12.2026;T2367;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;8;8,80
+21.12.2026;T2368;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;7;25,20
+22.12.2026;T2369;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;76;26,60
+22.12.2026;T2370;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;28;40,60
+22.12.2026;T2371;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;19;55,10
+22.12.2026;T2372;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;38;36,10
+22.12.2026;T2373;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;16;17,60
+22.12.2026;T2374;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;10;36,00
+22.12.2026;T2375;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;51;17,85
+22.12.2026;T2376;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;18;26,10
+22.12.2026;T2377;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;11;31,90
+22.12.2026;T2378;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;27;25,65
+22.12.2026;T2379;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;11;12,10
+22.12.2026;T2380;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;7;25,20
+23.12.2026;T2381;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;64;22,40
+23.12.2026;T2382;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;23;33,35
+23.12.2026;T2383;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;19;55,10
+23.12.2026;T2384;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;37;35,15
+23.12.2026;T2385;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;15;16,50
+23.12.2026;T2386;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;8;28,80
+23.12.2026;T2387;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;52;18,20
+23.12.2026;T2388;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;18;26,10
+23.12.2026;T2389;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;15;43,50
+23.12.2026;T2390;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;26;24,70
+23.12.2026;T2391;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;12;13,20
+23.12.2026;T2392;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;6;21,60
+24.12.2026;T2393;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;80;28,00
+24.12.2026;T2394;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;28;40,60
+24.12.2026;T2395;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;23;66,70
+24.12.2026;T2396;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;37;35,15
+24.12.2026;T2397;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;21;23,10
+24.12.2026;T2398;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;12;43,20
+24.12.2026;T2399;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;39;13,65
+24.12.2026;T2400;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;24;34,80
+24.12.2026;T2401;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;14;40,60
+24.12.2026;T2402;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;22;20,90
+24.12.2026;T2403;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;11;12,10
+24.12.2026;T2404;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;6;21,60
+25.12.2026;T2405;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;74;25,90
+25.12.2026;T2406;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;38;55,10
+25.12.2026;T2407;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;21;60,90
+25.12.2026;T2408;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;51;48,45
+25.12.2026;T2409;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;19;20,90
+25.12.2026;T2410;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;11;39,60
+25.12.2026;T2411;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;65;22,75
+25.12.2026;T2412;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;24;34,80
+25.12.2026;T2413;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;16;46,40
+25.12.2026;T2414;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;30;28,50
+25.12.2026;T2415;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;14;15,40
+25.12.2026;T2416;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;7;25,20
+26.12.2026;T2417;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;95;33,25
+26.12.2026;T2418;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;34;49,30
+26.12.2026;T2419;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;26;75,40
+26.12.2026;T2420;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;60;57,00
+26.12.2026;T2421;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;26;28,60
+26.12.2026;T2422;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;15;54,00
+26.12.2026;T2423;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;69;24,15
+26.12.2026;T2424;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;32;46,40
+26.12.2026;T2425;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;22;63,80
+26.12.2026;T2426;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;29;27,55
+26.12.2026;T2427;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;16;17,60
+26.12.2026;T2428;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;11;39,60
+27.12.2026;T2429;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Veri;106;37,10
+27.12.2026;T2430;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Veri;45;65,25
+27.12.2026;T2431;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Veri;23;66,70
+27.12.2026;T2432;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Veri;51;48,45
+27.12.2026;T2433;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Veri;26;28,60
+27.12.2026;T2434;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Veri;15;54,00
+27.12.2026;T2435;TEST-101;Ujë Shembull 0.5L;Marka Test;Pije;Dega Test Jug;68;23,80
+27.12.2026;T2436;TEST-102;Lëng Shembull Mollë 1L;Marka Test;Pije;Dega Test Jug;29;42,05
+27.12.2026;T2437;TEST-201;Kafe Shembull 200g;Kafe Test;Kafe;Dega Test Jug;17;49,30
+27.12.2026;T2438;TEST-301;Biskota Shembull 150g;Snack Test;Snack;Dega Test Jug;27;25,65
+27.12.2026;T2439;TEST-302;Çips Shembull 100g;Snack Test;Snack;Dega Test Jug;15;16,50
+27.12.2026;T2440;TEST-401;Detergjent Shembull 1L;Pastrim Test;Pastrim;Dega Test Jug;11;39,60
